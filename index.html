@@ -1,0 +1,1776 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ayush Mishra | Video Editor × Visual Designer</title>
+<meta name="description" content="Ayush Mishra: cinematic video editing, reels, YouTube edits, banners and thumbnails. Order in one tap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+ --pink:#ff3b9a;--pink-soft:#ff85c0;--red:#ff2e55;--purple:#8b5cf6;--blue:#38bdf8;--indigo:#6366f1;--gold:#f59e0b;--silver:#cbd5e1;
+ --grad:linear-gradient(110deg,#ff3b9a,#ff2e55 22%,#a855f7 48%,#38bdf8 74%,#ff6b9d 92%,#ff3b9a);
+ --gt:linear-gradient(100deg,#ff2e7a,#ff3d5a 18%,#9333ea 40%,#2563eb 58%,#ec4899 78%,#ff2e7a);
+ --hd:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
+ --bd:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;
+ --bg:#fff0f7;--bg-rgb:255,240,247;
+ --ink:#320b28;--mu:#6d3b5e;--muted-strong:#4a173c;
+ --card-bg:linear-gradient(145deg,rgba(255,255,255,.86),rgba(255,232,245,.82));
+ --pill-bg:rgba(255,255,255,.82);--pill-ink:#420f35;
+ --nav-bg:rgba(255,245,251,.8);--ln:rgba(255,59,154,.2);--ln-strong:rgba(255,59,154,.36);
+ --stroke:rgba(236,72,153,.22);--stroke-fig:rgba(236,72,153,.42);
+ --shadow:0 28px 72px -24px rgba(219,39,119,.2),0 8px 24px -10px rgba(139,92,246,.14);
+ --chip-bg:rgba(255,255,255,.86);--stat-bg:rgba(255,255,255,.76);--mq-bg:rgba(255,255,255,.62);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{
+ background:#fff0f7;
+ color:var(--ink);
+ font:400 1rem/1.65 var(--bd);
+ overflow-x:hidden;
+}
+.bgfx{
+ position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+ background:
+  radial-gradient(1100px 700px at 12% 8%,rgba(255,105,180,.34),transparent 62%),
+  radial-gradient(950px 680px at 88% 14%,rgba(255,68,102,.24),transparent 60%),
+  radial-gradient(1000px 760px at 78% 55%,rgba(168,85,247,.22),transparent 62%),
+  radial-gradient(950px 700px at 16% 80%,rgba(56,189,248,.24),transparent 62%),
+  linear-gradient(160deg,#fff0f7 0%,#ffe3f1 28%,#f9e8ff 58%,#eaf5ff 82%,#ffe9f2 100%);
+}
+a{color:inherit;text-decoration:none}
+
+/* ═══ MULTI-COLOR, GOLD, SILVER & CLEAN EDITORIAL TEXT SYSTEM ═══ */
+.g{
+ display:inline-block;
+ background:var(--grad);background-size:260% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ animation:sh 7s linear infinite;
+}
+.tx-gold{
+ display:inline-block;
+ background:linear-gradient(115deg,#b45309 0%,#d97706 38%,#f59e0b 72%,#ec4899 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.tx-silver{
+ display:inline-block;
+ background:linear-gradient(120deg,#1e1b4b 0%,#475569 52%,#64748b 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.tx-3d{
+ display:inline-block;
+ background:linear-gradient(120deg,#ec4899 0%,#f43f5e 30%,#8b5cf6 68%,#0284c7 100%);
+ background-size:220% 100%;
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ animation:sh 8s linear infinite;
+}
+.tx-rose3d{
+ display:inline-block;
+ background:linear-gradient(120deg,#831843 0%,#db2777 55%,#f43f5e 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+@keyframes sh{to{background-position:260% 0}}
+
+/* kinetic word-by-word reveal */
+.kword{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.04em .04em .12em;margin:-.04em -.04em -.12em}
+.kword>span{display:inline-block;transform:translateY(115%) rotate(2deg);opacity:0;transition:transform .72s cubic-bezier(.2,.85,.2,1),opacity .6s ease;transition-delay:calc(var(--wi,0)*50ms)}
+.in .kword>span,.kword.on>span{transform:none;opacity:1}
+
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad);background-size:200% 100%;animation:sh 5s linear infinite;z-index:99}
+
+/* lightweight GPU ambient glow clouds (zero blur lag) */
+.orb{position:absolute;border-radius:50%;will-change:transform}
+.o1{width:680px;height:680px;top:-180px;left:-160px;background:radial-gradient(closest-side,rgba(255,77,166,.32),rgba(255,133,192,.12) 55%,transparent)}
+.o2{width:620px;height:620px;top:24%;right:-180px;background:radial-gradient(closest-side,rgba(255,46,85,.24),rgba(255,110,160,.1) 55%,transparent)}
+.o3{width:640px;height:640px;top:58%;left:-140px;background:radial-gradient(closest-side,rgba(139,92,246,.24),rgba(192,132,252,.1) 55%,transparent)}
+.o4{width:660px;height:660px;bottom:-220px;left:34%;background:radial-gradient(closest-side,rgba(56,189,248,.26),rgba(125,211,252,.1) 55%,transparent)}
+
+/* navbar */
+nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:90;display:flex;align-items:center;justify-content:space-between;gap:8px;width:min(95vw,900px);padding:8px 10px 8px 20px;border-radius:99px;background:var(--nav-bg);backdrop-filter:blur(16px);border:1px solid var(--ln-strong);box-shadow:0 14px 36px -14px rgba(236,72,153,.28)}
+nav b{font:800 1.04rem var(--hd);letter-spacing:-.02em;white-space:nowrap;user-select:none}
+nav b .dot-trigger{cursor:pointer;display:inline-block;padding:0 2px}
+nav .navlinks{display:flex;align-items:center;gap:4px}
+nav a{padding:8px 14px;border-radius:99px;font-size:.86rem;font-weight:700;color:var(--mu);transition:.25s;white-space:nowrap}
+nav a:hover{color:var(--ink);background:rgba(255,59,154,.12)}
+nav a.cta{background:var(--grad);background-size:200% 100%;color:#fff;font-weight:800;animation:sh 6s linear infinite;box-shadow:0 8px 22px -6px rgba(255,46,85,.45)}
+
+/* Owner-only top icon (HIDDEN from everyone unless Owner Mode is unlocked) */
+.owner-only{display:none!important}
+body.is-owner .owner-only{display:inline-flex!important}
+body.is-owner .owner-block.owner-only{display:flex!important}
+.owner-pill{align-items:center;gap:6px;padding:7px 14px;border-radius:99px;border:1.5px solid #f59e0b;background:linear-gradient(120deg,#fef3c7,#fce7f3);color:#831843;font:800 .8rem var(--bd);cursor:pointer;box-shadow:0 6px 20px -6px rgba(245,158,11,.5);transition:.25s;white-space:nowrap}
+.owner-pill:hover{transform:translateY(-2px)}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:800;font-size:.94rem;margin:0 10px 10px 0;transition:transform .26s cubic-bezier(.2,.8,.2,1),box-shadow .26s,border-color .26s,background-position .35s;cursor:pointer}
+.btn.p{background:var(--grad);background-size:220% 100%;color:#fff;box-shadow:0 12px 30px -8px rgba(255,59,154,.55);border:none}
+.btn.p:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 16px 38px -6px rgba(255,46,85,.6)}
+.btn.s{border:1.5px solid var(--ln-strong);background:var(--pill-bg);color:var(--pill-ink);box-shadow:0 6px 18px -10px rgba(219,39,119,.22)}
+.btn.s:hover{border-color:var(--pink);transform:translateY(-3px)}
+.btn.add-btn{background:linear-gradient(115deg,#ff3b9a,#8b5cf6,#38bdf8);background-size:200% 100%;color:#fff;border:none;box-shadow:0 12px 32px -8px rgba(139,92,246,.5)}
+.btn.add-btn:hover{background-position:100% 0;transform:translateY(-3px)}
+.btn.mini{padding:8px 15px;font-size:.78rem;margin:0}
+
+.ey{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.22em;font-weight:800;text-transform:uppercase;background:linear-gradient(100deg,#db2777,#ef4444,#7c3aed,#0284c7);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+h2{font:800 clamp(2.4rem,6.6vw,5.2rem)/1 var(--hd);letter-spacing:-.04em;margin:10px 0}
+.head{padding:11vh 6vw 4.5vh;position:relative}
+.head .no{position:absolute;right:5vw;top:4vh;font:800 clamp(5.5rem,18vw,14rem)/1 var(--hd);letter-spacing:-.08em;color:transparent;-webkit-text-stroke:2px var(--stroke);pointer-events:none}
+.head p{color:var(--mu);max-width:600px;position:relative;font-size:1.06rem;font-weight:500}
+.head-tools{margin-top:18px;gap:10px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(38px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* marquee */
+.mq{overflow:hidden;border-block:1px solid var(--ln);background:var(--mq-bg);backdrop-filter:blur(10px);padding:16px 0}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite;font:800 1.45rem var(--hd);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq em{color:var(--red);font-style:normal}
+
+/* ═════════ HERO · giant rainbow/pink name behind portrait ═════════ */
+@property --sc{syntax:'<color>';inherits:true;initial-value:#ff5ca8}
+.intro{height:520vh;position:relative;--hx:0px;--fh:min(70svh,128vw);--fw:calc(var(--fh)*.7498);--nt:max(13svh,108px)}
+.intro .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.spot{position:absolute;z-index:1;left:calc(50% + var(--hx));bottom:0;width:calc(var(--fh)*1.32);height:calc(var(--fh)*1.32);margin-left:calc(var(--fh)*-.66);margin-bottom:calc(var(--fh)*-.2);border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,var(--sc),color-mix(in srgb,var(--sc) 34%,transparent) 42%,transparent 75%);opacity:0;transition:--sc 1.2s,opacity 1.6s .8s;will-change:transform}
+.go .spot{opacity:.52}
+.nmw{position:absolute;left:0;right:0;top:var(--nt);z-index:2;display:grid;place-items:center;pointer-events:none;transform-origin:50% 40%;will-change:transform;--fs:200px}
+.nmf,.nml{grid-area:1/1;position:relative;display:flex;justify-content:center;align-items:flex-start;gap:.14em;font:800 var(--fs)/.82 var(--hd);letter-spacing:-.055em;white-space:nowrap}
+.w{position:relative;display:flex;padding:.06em .07em .12em;overflow:hidden;perspective:900px;will-change:transform}
+.done .w{overflow:visible}
+.l{display:inline-block}
+.nmf .l{padding:.06em .1em;margin:-.06em -.1em;color:transparent;background:var(--gt);background-size:var(--W,1800px) 100%;background-position:calc(var(--gp,0px) - var(--x,0px)) 0;background-repeat:repeat-x;-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 12px 26px rgba(236,72,153,.2));transform:translateY(112%) rotateX(-80deg);animation:up 1.15s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*70ms + .2s);animation-play-state:paused}
+@keyframes up{to{transform:none}}
+.go .nmf .l{animation-play-state:running}
+.nml{opacity:0}.nml .l{color:transparent;-webkit-text-stroke:2px var(--stroke-fig)}
+.ish{position:absolute;inset:0;z-index:3;opacity:0;pointer-events:none;background:linear-gradient(90deg,rgba(var(--bg-rgb),.94),rgba(var(--bg-rgb),.7) 40%,rgba(var(--bg-rgb),0) 70%)}
+.figbox{position:absolute;inset:0;z-index:4;pointer-events:none}
+.fig{position:absolute;bottom:-1.5svh;left:calc(50% + var(--hx) - var(--fw)*.5);width:var(--fw);height:var(--fh);transform-origin:50% 18%;will-change:transform}
+.fig::before{content:"";position:absolute;inset:-6px;border-radius:34px;background:radial-gradient(closest-side,rgba(255,59,154,.55),rgba(139,92,246,.32) 60%,transparent);opacity:0;z-index:-1}.go .fig::before{animation:glowin 1.4s ease 1.2s forwards}@keyframes glowin{to{opacity:.8}}
+.fig img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 20%;border-radius:28px 28px 0 0;border:3px solid rgba(255,255,255,.88);border-bottom:0;box-sizing:border-box;box-shadow:0 24px 60px -15px rgba(219,39,119,.35);clip-path:inset(100% 0 0 0);-webkit-user-drag:none;user-select:none}
+.go .fig img{animation:figin 1.4s cubic-bezier(.65,0,.2,1) .5s both}
+@keyframes figin{0%{clip-path:inset(100% 0 0 0);filter:brightness(1.8) saturate(.6)}100%{clip-path:inset(0 0 0 0);filter:none}}
+.fig::after{content:"";position:absolute;left:-16%;right:-16%;bottom:0;height:3px;opacity:0;background:linear-gradient(90deg,transparent,var(--blue),#fff,var(--pink),var(--red),transparent);box-shadow:0 0 24px 5px rgba(255,59,154,.5)}
+.go .fig::after{animation:scan 1.4s cubic-bezier(.65,0,.2,1) .5s both}
+@keyframes scan{0%{bottom:0;opacity:1}90%{opacity:1}100%{bottom:100%;opacity:0}}
+.vig{position:absolute;inset:0;z-index:5;pointer-events:none;background:linear-gradient(0deg,rgba(var(--bg-rgb),.78),rgba(var(--bg-rgb),0) 24%)}
+.chip{position:absolute;z-index:6;opacity:0;will-change:transform,opacity;pointer-events:none}
+.chip .in{display:block;padding:10px 18px;border-radius:99px;background:var(--chip-bg);backdrop-filter:blur(12px);border:1.5px solid var(--ln-strong);box-shadow:0 12px 28px -10px rgba(236,72,153,.28);font-weight:700;font-size:.86rem;color:var(--ink);white-space:nowrap;opacity:0;animation:chipin .9s cubic-bezier(.2,.8,.2,1) 1.9s both paused,fl 4s ease-in-out 2.8s infinite paused}
+.go .chip .in{animation-play-state:running}
+@keyframes chipin{from{opacity:0;translate:0 26px}to{opacity:1;translate:0 0}}
+@keyframes fl{50%{translate:0 -10px}}
+#c1{left:calc(50% + var(--hx) - var(--fw)*1.02);bottom:calc(var(--fh)*.4)}
+#c2{left:calc(50% + var(--hx) + var(--fw)*.56);bottom:calc(var(--fh)*.7)}#c2 .in{animation-delay:2.1s,3s}
+.spin{position:absolute;z-index:6;left:calc(50% + var(--hx) + var(--fw)*.54);bottom:calc(var(--fh)*.3);width:clamp(96px,9vw,136px);aspect-ratio:1;will-change:opacity;pointer-events:none}
+.spin .rg{position:absolute;inset:0;will-change:transform}.spin svg{width:100%;height:100%;overflow:visible;animation:rot2 18s linear infinite}
+@keyframes rot2{to{transform:rotate(360deg)}}
+.spin text{font:800 9.5px var(--bd);fill:#9d174d}.spin i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:1.5rem;color:var(--pink)}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border-radius:99px;border:1.5px solid var(--ln-strong);background:var(--chip-bg);backdrop-filter:blur(10px);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#be185d;box-shadow:0 8px 22px -8px rgba(236,72,153,.25)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 12px #10b981;animation:pl 1.6s infinite}@keyframes pl{50%{opacity:.3;transform:scale(.7)}}
+.role{font:800 clamp(1.15rem,2.4vw,1.75rem) var(--hd);color:var(--ink)}
+.ia{position:absolute;z-index:6;will-change:opacity}
+.ia>*{animation:fadeup .9s cubic-bezier(.2,.8,.2,1) 1.6s both paused}.go .ia>*{animation-play-state:running}.ia>*:nth-child(2){animation-delay:1.75s}.ia>*:nth-child(3){animation-delay:1.9s}
+.ia.hr>*:nth-child(2){animation-delay:1.85s}
+@keyframes fadeup{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+.hl{left:6vw;bottom:8svh;display:flex;flex-direction:column;align-items:flex-start;gap:14px;max-width:max(240px,calc(50vw + var(--hx) - var(--fw)*.55 - 6vw - 16px))}
+.hint{letter-spacing:.28em;font-size:.72rem;color:#7c3aed;font-weight:800}.hint span{display:inline-block;animation:bob2 1.6s ease-in-out infinite}@keyframes bob2{50%{translate:0 6px}}
+.hr{right:6vw;bottom:max(8svh,94px);display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;max-width:max(240px,calc(50vw - var(--hx) - var(--fw)*.45 - 6vw - 16px))}.hr .btn{margin:0}
+@media(max-width:1100px) and (min-aspect-ratio:19/20){.hr{flex-direction:column;align-items:flex-end}}
+@media(max-width:1250px) and (min-aspect-ratio:19/20){.hl .badge{white-space:nowrap;font-size:.64rem;letter-spacing:.07em;padding:7px 12px}}
+.vert{--fh:min(66svh,128vw);--nt:max(12.5svh,100px)}
+.vert .nmf,.vert .nml{flex-direction:column;align-items:center;gap:0;line-height:.84}
+.vert .vig{background:linear-gradient(0deg,rgba(var(--bg-rgb),.96),rgba(var(--bg-rgb),.68) 28%,rgba(var(--bg-rgb),0) 56%)}
+.vert .ish{z-index:5;background:linear-gradient(0deg,rgba(var(--bg-rgb),.98),rgba(var(--bg-rgb),.86) 48%,rgba(var(--bg-rgb),0) 84%)}
+.vert .chip,.vert .spin,.vert .hint{display:none}
+.vert .hl{left:0;right:0;bottom:22svh;align-items:center;text-align:center;max-width:none;gap:12px}
+.vert .hr{left:0;right:0;bottom:11svh;justify-content:center;max-width:none;flex-direction:row}
+.vert .ch{top:auto;bottom:7svh;translate:none;left:5vw;right:5vw;width:auto}
+.vert .dots{right:2vw}
+.ch{position:absolute;z-index:7;left:6vw;top:55%;translate:0 -50%;width:min(88vw,620px);opacity:0;pointer-events:none;will-change:transform,opacity}.ch h2{margin:10px 0 14px}.ch p{color:var(--muted-strong);font-size:1.1rem;font-weight:500;margin-bottom:18px;max-width:560px}.ch b{font-weight:800}
+.rt2{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 22px}.rt2 div{padding:14px 22px;border-radius:18px;background:var(--chip-bg);border:1.5px solid var(--ln);backdrop-filter:blur(10px);box-shadow:0 10px 24px -12px rgba(236,72,153,.25)}.rt2 small{display:block;color:var(--mu);font-size:.75rem;font-weight:700}.rt2 strong{font:800 1.7rem var(--hd)}
+.dots{position:absolute;right:3vw;top:50%;translate:0 -50%;z-index:8;display:flex;flex-direction:column;gap:10px}.dots b{width:5px;height:22px;border-radius:5px;background:rgba(219,39,119,.25);transition:.3s}.dots b.on{height:48px;background:var(--grad)}
+
+/* ═════════ SPLIT SHOWCASE CARDS (Details Left · Photo/Video Right) ═════════ */
+.splits{padding:0 6vw 8vh;display:flex;flex-direction:column;gap:clamp(28px,4.5vw,56px)}
+.split-card{position:relative;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.2fr);gap:clamp(26px,4.5vw,60px);align-items:center;padding:clamp(24px,3.8vw,48px);border-radius:36px;background:var(--card-bg);backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.85);box-shadow:var(--shadow);overflow:hidden;transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s,border-color .35s}
+.split-card::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(620px circle at 85% 50%,color-mix(in srgb,var(--glow,var(--pink)) 16%,transparent),transparent 65%)}
+.split-card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--glow,var(--pink)) 55%,#fff);box-shadow:0 36px 80px -24px color-mix(in srgb,var(--glow,var(--pink)) 35%,transparent)}
+.split-info{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start}
+.split-kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:color-mix(in srgb,var(--glow,var(--pink)) 85%,#4a044e);margin-bottom:14px}
+.split-kicker span.num{display:inline-grid;place-items:center;padding:4px 11px;border-radius:99px;background:color-mix(in srgb,var(--glow,var(--pink)) 18%,#fff);border:1.5px solid color-mix(in srgb,var(--glow,var(--pink)) 42%,#fff)}
+.split-info h3{font:800 clamp(1.8rem,3.2vw,2.75rem)/1.1 var(--hd);letter-spacing:-.035em;margin-bottom:14px}
+.split-info p{color:var(--mu);font-size:1.04rem;font-weight:500;line-height:1.7;max-width:48ch;margin-bottom:22px}
+.split-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:22px}
+.split-meta .tag-pill{padding:7px 14px;border-radius:99px;border:1.5px solid rgba(148,163,184,.45);background:linear-gradient(180deg,#ffffff,#f1f5f9);font-size:.78rem;font-weight:800;color:#475569;box-shadow:0 3px 8px -4px rgba(100,116,139,.3)}
+.split-meta .pr{display:inline-flex;align-items:center;padding:7px 16px;border-radius:99px;font-weight:800;font-size:.88rem;color:#451a03;background:linear-gradient(120deg,#fef08a,#fbbf24,#f59e0b);box-shadow:0 6px 16px -6px rgba(245,158,11,.55)}
+.split-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.split-actions .btn{margin:0}
+
+.split-media{position:relative;z-index:2}
+.split-media::before{content:"";position:absolute;inset:-10px;border-radius:32px;background:radial-gradient(closest-side,color-mix(in srgb,var(--glow,var(--pink)) 45%,transparent),transparent 78%);z-index:-1}
+.media-frame{position:relative;border-radius:26px;overflow:hidden;border:3px solid rgba(255,255,255,.92);background:#fff5fa;box-shadow:0 22px 50px -18px rgba(157,23,77,.28)}
+.media-frame[data-lb]{cursor:zoom-in}
+.media-frame img,.media-frame video{width:100%;height:auto;display:block;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.media-frame video{aspect-ratio:16/9;object-fit:cover}
+.split-card:hover .media-frame img{transform:scale(1.025)}
+
+/* Owner card controls */
+.card-owner-bar{display:none;gap:8px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--ln-strong);width:100%}
+body.is-owner .card-owner-bar{display:flex;flex-wrap:wrap}
+
+/* reels */
+.reels{padding:9vh 6vw 11vh;perspective:1400px;overflow:hidden}
+.ph3{display:flex;gap:3vw;justify-content:center;flex-wrap:wrap;margin-top:6vh}
+.ph{flex:0 1 min(27vw,310px);min-width:230px;aspect-ratio:9/16;border-radius:30px;overflow:hidden;border:3px solid rgba(255,255,255,.9);background:#1b0816;position:relative;box-shadow:0 32px 70px -18px rgba(236,72,153,.38),0 0 42px -10px rgba(139,92,246,.32);will-change:transform,opacity;transform-style:preserve-3d}
+.ph:nth-child(even){box-shadow:0 32px 70px -18px rgba(139,92,246,.38),0 0 42px -10px rgba(56,189,248,.32)}
+.ph video{width:100%;height:100%;object-fit:cover;display:block}
+.ph .pt{position:absolute;left:0;right:0;bottom:0;padding:18px 16px;font-size:.82rem;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(50,11,40,.88))}
+.ph .pt b{display:block;color:#fde047;font-size:.95rem}
+.ph .reel-del{position:absolute;top:12px;right:12px;z-index:5;display:none;padding:6px 11px;border-radius:99px;border:none;background:#ff2e55;color:#fff;font:800 .74rem var(--bd);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+body.is-owner .ph .reel-del{display:inline-flex}
+
+/* about */
+.about{display:grid;grid-template-columns:.82fr 1.18fr;gap:6vw;align-items:center;padding:11vh 6vw}
+.ring{position:relative;border-radius:36px;padding:5px;background:conic-gradient(from var(--a,0deg),#ff3b9a,#ff2e55,#8b5cf6,#38bdf8,#fbbf24,#ff3b9a);animation:rot 6s linear infinite;box-shadow:0 24px 60px -16px rgba(236,72,153,.32)}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}@keyframes rot{to{--a:360deg}}
+.ring img{display:block;width:100%;border-radius:32px;transform:scale(1.1);will-change:transform}.ring div{overflow:hidden;border-radius:32px}
+.scrub{font:700 clamp(1.38rem,3vw,2.35rem)/1.32 var(--hd);letter-spacing:-.025em;color:var(--ink)}
+.scrub span{opacity:.22;transition:opacity .3s}.scrub span.on{opacity:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.st{padding:20px;border:1.5px solid rgba(255,255,255,.88);border-radius:22px;background:var(--stat-bg);backdrop-filter:blur(10px);box-shadow:0 12px 30px -14px rgba(236,72,153,.2);transition:transform .3s,border-color .3s}
+.st:hover{transform:translateY(-4px);border-color:var(--pink)}
+.st strong{display:block;font:800 2.5rem/1 var(--hd)}.st small{color:var(--mu);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.tl{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tl span{padding:9px 16px;border-radius:99px;border:1.5px solid rgba(255,255,255,.88);background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,228,242,.88));font-weight:700;font-size:.88rem;color:#6d1b4b;box-shadow:0 6px 16px -8px rgba(236,72,153,.22);transition:.3s}
+.tl span:hover{transform:translateY(-3px);border-color:var(--pink)}
+
+/* contact */
+.ct{margin:4vh 6vw 40px;padding:9vh 5vw;border-radius:40px;text-align:center;background:linear-gradient(135deg,rgba(255,255,255,.84),rgba(255,224,240,.86) 45%,rgba(236,232,255,.88) 75%,rgba(224,242,254,.86));border:2px solid rgba(255,255,255,.92);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.rt{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0}
+.rt div{padding:18px 28px;border-radius:20px;background:rgba(255,255,255,.88);border:1.5px solid var(--ln);min-width:200px;box-shadow:0 12px 26px -14px rgba(219,39,119,.25);transition:.3s}
+.rt div:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--pink)}
+.rt small{display:block;color:var(--mu);font-weight:700}.rt strong{font:800 2.1rem var(--hd)}
+.ct p{color:var(--mu);margin:4px 0;font-weight:600}.ct a.l{color:#db2777;font-weight:800}
+footer{text-align:center;padding:20px 0 90px;color:var(--mu);font-size:.82rem;letter-spacing:.08em;font-weight:700}
+
+#wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:95;padding:14px 24px;border-radius:99px;font-weight:800;background:linear-gradient(120deg,#25d366,#10b981);color:#fff;box-shadow:0 12px 34px -6px rgba(16,185,129,.55);animation:wp 2.2s infinite}@keyframes wp{50%{box-shadow:0 12px 46px 2px rgba(16,185,129,.7)}}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(45,11,40,.86);backdrop-filter:blur(12px);display:none;place-items:center;cursor:zoom-out;padding:3vw}#lb.on{display:grid}#lb img{max-width:100%;max-height:100%;border-radius:18px;border:3px solid rgba(255,255,255,.85)}
+
+/* ═════════ OWNER PIN MODAL & FULL-SCREEN CREATOR STUDIO PAGE ═════════ */
+.modal-bg{position:fixed;inset:0;z-index:300;background:rgba(50,11,40,.55);backdrop-filter:blur(12px);display:none;place-items:center;padding:20px}
+.modal-bg.on{display:grid}
+.pin-box{width:min(94vw,420px);padding:32px;border-radius:30px;background:linear-gradient(155deg,#fff,#fff0f7);border:2px solid rgba(255,255,255,.95);box-shadow:0 32px 80px -16px rgba(157,23,77,.4);text-align:center}
+.pin-box h3{font:800 1.6rem var(--hd);margin-bottom:8px;color:var(--ink)}
+.pin-box p{font-size:.92rem;color:var(--mu);margin-bottom:18px}
+.pin-box input{width:100%;padding:13px 18px;border-radius:16px;border:1.5px solid var(--ln-strong);background:#fff;font:700 1.1rem var(--bd);text-align:center;letter-spacing:.25em;color:var(--ink);outline:none;margin-bottom:14px}
+.pin-box input:focus{border-color:var(--pink)}
+.pin-err{color:#e11d48;font-size:.82rem;font-weight:700;min-height:20px;margin-bottom:8px}
+
+/* Full-screen Studio Page (opens cleanly on + Add Thumbnail / + Add Video) */
+#studioPage{position:fixed;inset:0;z-index:260;display:none;overflow-y:auto;background:
+  radial-gradient(900px 600px at 10% 10%,rgba(255,105,180,.28),transparent 60%),
+  radial-gradient(900px 600px at 90% 15%,rgba(139,92,246,.22),transparent 60%),
+  linear-gradient(155deg,#fff2f8,#fce7f3 45%,#f3e8ff 80%,#e0f2fe);
+ padding:24px 5vw 60px}
+#studioPage.on{display:block}
+.st-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:1280px;margin:0 auto 24px;padding:14px 22px;border-radius:99px;background:rgba(255,255,255,.86);border:1.5px solid rgba(255,255,255,.95);box-shadow:0 12px 32px -12px rgba(219,39,119,.25)}
+.st-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.st-tab{padding:9px 18px;border-radius:99px;border:1.5px solid var(--ln);background:#fff;font:800 .86rem var(--bd);color:var(--mu);cursor:pointer;transition:.2s}
+.st-tab.on{background:var(--grad);color:#fff;border-color:transparent}
+.st-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:start}
+.st-panel{padding:28px;border-radius:28px;background:rgba(255,255,255,.88);border:1.5px solid #fff;box-shadow:var(--shadow)}
+.st-panel h3{font:800 1.4rem var(--hd);margin-bottom:16px}
+.fld{margin-bottom:14px}
+.fld label{display:block;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:6px}
+.fld input,.fld textarea,.fld select{width:100%;padding:11px 14px;border-radius:14px;border:1.5px solid rgba(236,72,153,.24);background:#fff;font:600 .94rem var(--bd);color:var(--ink);outline:none}
+.fld input:focus,.fld textarea:focus,.fld select:focus{border-color:var(--pink)}
+.fld textarea{min-height:80px;resize:vertical}
+.fld-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sw{width:30px;height:30px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.15);cursor:pointer;transition:transform .2s}
+.sw.on{transform:scale(1.18);outline:2.5px solid var(--ink)}
+.frame-designer{margin-top:14px;padding:16px;border-radius:20px;background:#fff5fa;border:1.5px dashed rgba(236,72,153,.35)}
+.st-preview-wrap{position:sticky;top:24px}
+.st-canvas-box{border-radius:22px;overflow:hidden;border:3px solid #fff;box-shadow:0 20px 44px -14px rgba(219,39,119,.3);margin-bottom:18px;background:#fff}
+.st-canvas-box canvas{width:100%;height:auto;display:block}
+
+@media(max-width:960px){
+ .about,.split-card,.st-grid{grid-template-columns:1fr}
+ .split-media{order:-1}
+ nav .navlinks a:not(.cta){display:none}
+ .ph3{flex-direction:column;align-items:center}.ph{flex:none;width:72vw}
+ .stats,.fld-row{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}.kword>span{transform:none;opacity:1}}
+</style></head><body class="" style="">
+<div id="bar" style="transform: scaleX(0);"></div>
+<div class="bgfx"><div class="orb o1" style="transform: translate3d(0px, 0px, 0px);"></div><div class="orb o2" style="transform: translate3d(0px, 0px, 0px);"></div><div class="orb o3" style="transform: translate3d(0px, 0px, 0px);"></div><div class="orb o4" style="transform: translate3d(0px, 0px, 0px);"></div></div>
+
+<nav>
+ <b id="navBrand"><span id="nbFirst">AYUSH</span><span class="g dot-trigger" id="secretDot" title="Portfolio">.</span><span id="nbLast">MISHRA</span></b>
+ <div class="navlinks">
+  <a href="#designs">Designs</a>
+  <a href="#videos">Videos</a>
+  <a href="#about">About</a>
+  <button class="owner-pill owner-only" id="ownerBarBtn" type="button">👑 Owner Studio</button>
+  <a class="cta" href="#contact">Hire me</a>
+ </div>
+</nav>
+<a id="wa" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20place%20an%20order.">💬 Order on WhatsApp</a>
+
+<header class="intro go done" id="top" style="--hx: -55px;"><div class="pin" id="stage">
+ <div class="spot" id="spot" style="transform: translate3d(-1.59489px, 0px, 0px) scale(1);"></div>
+ <h1 class="sr">Ayush Mishra · Video Editor × Visual Designer</h1>
+ <div class="nmw" id="nmc" aria-hidden="true" style="--fs: 234.66666666666666px; transform: translate3d(3.18978px, 2.48825px, 0px) scale(1);"><div class="nmf" id="nmf" style="--W: 1520px; opacity: 1; --gp: 27.219434049898123px;"><div class="w w1" style="transform: translate3d(0px, 0px, 0px);"><span class="l" style="--i: 0; --x: -7px; translate: 0px -5.34141e-10px;">A</span><span class="l" style="--i: 1; --x: 135px; translate: 0px -8.07362e-07px;">Y</span><span class="l" style="--i: 2; --x: 261px; translate: 0px -0.000268561px;">U</span><span class="l" style="--i: 3; --x: 396px; translate: 0px -0.0268322px;">S</span><span class="l" style="--i: 4; --x: 520px; translate: 0px -0.793884px;">H</span></div><div class="w w2" style="transform: translate3d(0px, 0px, 0px);"><span class="l" style="--i: 5; --x: 722px; translate: 0px -14.8352px;">M</span><span class="l" style="--i: 6; --x: 902px; translate: 0px -16.4361px;">I</span><span class="l" style="--i: 7; --x: 946px; translate: 0px -9.76102px;">S</span><span class="l" style="--i: 8; --x: 1070px; translate: 0px -1.5718px;">H</span><span class="l" style="--i: 9; --x: 1207px; translate: 0px -0.0665254px;">R</span><span class="l" style="--i: 10; --x: 1338px; translate: 0px -0.000694335px;">A</span></div></div><div class="nml" id="nml" style="opacity: 0;"><div class="w w1" style="transform: translate3d(0px, 0px, 0px);"><span class="l" style="--i:0">A</span><span class="l" style="--i:1">Y</span><span class="l" style="--i:2">U</span><span class="l" style="--i:3">S</span><span class="l" style="--i:4">H</span></div><div class="w w2" style="transform: translate3d(0px, 0px, 0px);"><span class="l" style="--i:5">M</span><span class="l" style="--i:6">I</span><span class="l" style="--i:7">S</span><span class="l" style="--i:8">H</span><span class="l" style="--i:9">R</span><span class="l" style="--i:10">A</span></div></div></div>
+ <div class="ish" id="ish" style="opacity: 0;"></div>
+ <div class="figbox"><div class="fig" id="fig" style="transform: perspective(1400px) translate3d(-1.7721px, 0px, 0px) scale(1) rotateY(0.53163deg);"><img id="fimg" src="assets/ayush_portrait.jpg" alt="Ayush Mishra" fetchpriority="high" decoding="async" draggable="false"></div></div>
+ <div class="vig"></div>
+ <div class="chip" id="c1" style="opacity: 1; transform: translate3d(-3.89862px, -3.73237px, 0px);"><span class="in"><b class="tx-gold" id="chipYrs">5+</b> years of editing</span></div>
+ <div class="chip" id="c2" style="opacity: 1; transform: translate3d(-6.37955px, -3.73237px, 0px);"><span class="in"><b class="g">Reels</b> · Shorts · YouTube</span></div>
+ <div class="spin" id="spin" style="opacity: 1;"><div class="rg" id="rg" style="transform: rotate(0deg);"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"></path></defs><text style="letter-spacing: 3.57854px;"><textPath href="#cp">VIDEO EDITOR • VISUAL DESIGNER • </textPath></text></svg></div><i>✦</i></div>
+ <div class="ia hl" style="opacity: 1;"><span class="badge" id="ibadge"><i></i> <span id="badgeTxt">Available for projects · 2026</span></span><p class="role" id="irole">Video Editor × <span class="tx-gold">Visual Designer</span></p><div class="hint" id="ihint"><span>SCROLL TO MEET ME ↓</span></div></div>
+ <div class="ia hr" id="ibtn" style="opacity: 1;"><a class="btn p" href="#designs">See my designs</a><a class="btn s" href="#videos">Watch my edits</a></div>
+ <article class="ch" style="opacity: 0; transform: translate3d(0px, 70px, 0px); pointer-events: none;"><div class="ey">01 · Who I am</div><h2><span class="tx-silver">Video Editor</span> <span class="tx-gold">×</span><br><span class="tx-3d">Visual Designer.</span></h2><p>I turn raw footage into stories people can’t scroll past, and ideas into bold, cinematic visuals built to stand out.</p></article>
+ <article class="ch" style="opacity: 0; transform: translate3d(0px, 70px, 0px); pointer-events: none;"><div class="ey">02 · Experience</div><h2><span class="tx-gold"><b id="yrs">0</b>+ years</span><br><span class="tx-rose3d">of craft.</span></h2><p>Pacing, rhythm and visual flow, practised every day. Hooks, captions, sound design and clean transitions.</p></article>
+ <article class="ch" style="opacity: 0; transform: translate3d(0px, 70px, 0px); pointer-events: none;"><div class="ey">03 · What I make</div><h2><span class="tx-3d">Reels. Shorts.</span><br><span class="tx-gold">YouTube. Banners.</span></h2><p>Short-form edits, long-form storytelling, livestream banners and thumbnails, built with CapCut, Canva and AI-assisted tools.</p></article>
+ <article class="ch" style="opacity: 0; transform: translate3d(0px, 70px, 0px); pointer-events: none;"><div class="ey">04 · Let’s work</div><h2><span class="tx-silver">Ready when</span> <span class="tx-3d">you are.</span></h2><div class="rt2"><div><small>Designs from</small><strong class="tx-gold" id="pDesignH">₹500</strong></div><div><small>Edits from</small><strong class="tx-3d" id="pEditH">₹1,000</strong></div><div><small>Featured edit</small><strong class="tx-silver" id="pFeatH">₹5,000</strong></div></div><a class="btn p ord" data-o="" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20a%20project">Order on WhatsApp →</a><a class="btn s" href="#designs">See my work ↓</a></article>
+ <div class="dots" id="idots"><b></b><b></b><b></b><b></b></div>
+</div></header>
+<div class="mq"><div id="mq"><span class="tx-3d">REELS</span><em>✦</em><span class="tx-gold">SHORTS</span><em>✦</em><span class="g">YOUTUBE EDITS</span><em>✦</em><span class="tx-silver">THUMBNAILS</span><em>✦</em><span class="tx-3d">BANNERS</span><em>✦</em><span class="tx-gold">COLOR GRADING</span><em>✦</em><span class="tx-3d">REELS</span><em>✦</em><span class="tx-gold">SHORTS</span><em>✦</em><span class="g">YOUTUBE EDITS</span><em>✦</em><span class="tx-silver">THUMBNAILS</span><em>✦</em><span class="tx-3d">BANNERS</span><em>✦</em><span class="tx-gold">COLOR GRADING</span><em>✦</em></div></div>
+
+<section id="designs">
+ <div class="head">
+  <div class="no">01</div>
+  <div class="ey rv" style="transition-delay: 0ms;">Section one · Design Universe</div>
+  <h2 class="rv kin" data-kin-done="1" style="transition-delay: 65ms;"><span class=""><span class="kword"><span class="tx-silver" style="--wi: 0;">Design</span></span></span> <span class=""><span class="kword"><span class="tx-3d" style="--wi: 1;">Universe</span></span></span></h2>
+  <p class="rv" id="designSub" style="transition-delay: 130ms;">Visual directions crafted with vibrant color, contrast and clean hierarchy — details on the left, full artwork on the right.</p>
+  <div class="head-tools owner-block owner-only">
+   <button class="btn add-btn" id="openThumbStudio" type="button">＋ Add New Thumbnail / Design</button>
+   <button class="btn s" id="openTextStudio1" type="button">✏️ Edit Site Texts &amp; Info</button>
+   <button class="btn s" id="exportHtmlBtn1" type="button">⬇ Save / Export HTML</button>
+  </div>
+ </div>
+ <div class="splits" id="stack">
+  <article class="split-card rv" data-builtin="d1" style="--glow: #38bdf8; transition-delay: 0ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">01</span> Livestream Banner</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-rose3d" style="--wi: 0;">Devbrat</span></span> <span class="kword"><span class="tx-rose3d" style="--wi: 1;">Live</span></span> <span class="kword"><span class="tx-rose3d" style="--wi: 2;">—</span></span> <span class="kword"><span class="tx-rose3d" style="--wi: 3;">Livestream</span></span> <span class="kword"><span class="tx-rose3d" style="--wi: 4;">Banner</span></span></span></h3>
+    <p>High-contrast gaming stream banner crafted with energetic lighting, glowing rim highlights, and bold display typography built to pop across YouTube and Twitch.</p>
+    <div class="split-meta"><span class="pr">₹500</span><span class="tag-pill">Stream banner</span><span class="tag-pill">Gaming neon</span><span class="tag-pill">Bold type</span></div>
+    <div class="split-actions"><a class="btn p ord" data-o="Devbrat Live banner (₹500)" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20Devbrat%20Live%20banner%20(%E2%82%B9500)">Order this →</a></div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-builtin="d1" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="d1" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media"><figure class="media-frame" data-lb=""><img loading="lazy" src="assets/banner_devbrat.png" alt="Devbrat Live banner"></figure></div>
+  </article>
+
+  <article class="split-card rv" data-builtin="d2" style="--glow: #8b5cf6; transition-delay: 130ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">02</span> Story Thumbnail</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-3d" style="--wi: 0;">YouTube</span></span> <span class="kword"><span class="tx-3d" style="--wi: 1;">Story</span></span> <span class="kword"><span class="tx-3d" style="--wi: 2;">Thumbnail</span></span></span></h3>
+    <p>Deep violet cinematic grading paired with expressive portrait framing and high-impact title treatment designed to maximize click-through rate on storytelling videos.</p>
+    <div class="split-meta"><span class="pr">₹1,000</span><span class="tag-pill">16:9 thumbnail</span><span class="tag-pill">Cinematic grade</span><span class="tag-pill">Max clicks</span></div>
+    <div class="split-actions"><a class="btn p ord" data-o="YouTube thumbnail (₹1,000)" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20YouTube%20thumbnail%20(%E2%82%B91%2C000)">Order this →</a></div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-builtin="d2" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="d2" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media"><figure class="media-frame" data-lb=""><img loading="lazy" src="assets/thumbnail_me_before.png" alt="YouTube thumbnail"></figure></div>
+  </article>
+
+  <article class="split-card rv" data-builtin="d3" style="--glow: #ff2e55; transition-delay: 65ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">03</span> Channel Banner</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-gold" style="--wi: 0;">Hyper-realistic</span></span> <span class="kword"><span class="tx-gold" style="--wi: 1;">Channel</span></span> <span class="kword"><span class="tx-gold" style="--wi: 2;">Banner</span></span></span></h3>
+    <p>Premium night-city atmosphere with rich atmospheric depth, warm-vs-cool contrast, and hyper-realistic visual composition tailored for standout creator channels.</p>
+    <div class="split-meta"><span class="pr">₹2,000</span><span class="tag-pill">Channel banner</span><span class="tag-pill">Hyper-real</span><span class="tag-pill">Premium</span></div>
+    <div class="split-actions"><a class="btn p ord" data-o="Hyper-realistic banner (₹2,000)" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20Hyper-realistic%20banner%20(%E2%82%B92%2C000)">Order this →</a></div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-builtin="d3" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="d3" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media"><figure class="media-frame" data-lb=""><img loading="lazy" src="assets/banner_hyperrealistic.png" alt="Hyper-realistic banner"></figure></div>
+  </article>
+
+  <article class="split-card rv" data-builtin="d4" style="--glow: #ff3b9a; transition-delay: 0ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">04</span> Portrait &amp; Poster</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-3d" style="--wi: 0;">Hyper-realistic</span></span> <span class="kword"><span class="tx-3d" style="--wi: 1;">Portrait</span></span> <span class="kword"><span class="tx-3d" style="--wi: 2;">/</span></span> <span class="kword"><span class="tx-3d" style="--wi: 3;">Poster</span></span></span></h3>
+    <p>Vibrant night-fair lighting, seamless multi-layer composite blending, and crisp subject depth — balancing warm temple illumination with neon color accents.</p>
+    <div class="split-meta"><span class="pr">₹2,000</span><span class="tag-pill">Portrait poster</span><span class="tag-pill">Hyper-real</span><span class="tag-pill">Night lighting</span></div>
+    <div class="split-actions"><a class="btn p ord" data-o="Hyper-realistic Portrait / Poster (₹2,000)" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20Hyper-realistic%20Portrait%20%2F%20Poster%20(%E2%82%B92%2C000)">Order this →</a></div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-builtin="d4" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="d4" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media"><figure class="media-frame" data-lb=""><img loading="lazy" src="assets/portrait_shyam_mandir.jpg" alt="Hyper-realistic Portrait / Poster"></figure></div>
+  </article>
+ </div>
+</section>
+
+<section id="videos">
+ <div class="head">
+  <div class="no">02</div>
+  <div class="ey rv" style="transition-delay: 130ms;">Section two · Video editing</div>
+  <h2 class="rv kin" data-kin-done="1" style="transition-delay: 0ms;"><span class=""><span class="kword"><span class="tx-gold" style="--wi: 0;">Video</span></span></span> <span class=""><span class="kword"><span class="tx-3d" style="--wi: 1;">Showcase</span></span></span></h2>
+  <p class="rv" id="videoSub" style="transition-delay: 65ms;">Every featured edit sits side-by-side with its breakdown and plays automatically as you scroll into view.</p>
+  <div class="head-tools owner-block owner-only">
+   <button class="btn add-btn" id="openVideoStudio" type="button">＋ Add New Video / Reel</button>
+  </div>
+ </div>
+ <div class="splits" id="videoSplits" style="padding-bottom:4vh">
+  <article class="split-card rv" data-vcard="" data-builtin="v1" style="--glow: #ff3b9a; transition-delay: 130ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">★</span> Featured Edit</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-rose3d" style="--wi: 0;">Cinematic</span></span></span> <span class=""><span class="kword"><span class="tx-gold" style="--wi: 1;">Showcase</span></span></span></h3>
+    <p>Full-HD showcase edit built with beat-synced transitions, kinetic pacing, layered sound design, and a polished cinematic color grade.</p>
+    <div class="split-meta"><span class="pr">₹5,000</span><span class="tag-pill">Full-HD edit</span><span class="tag-pill">Sound design</span><span class="tag-pill">Color grade</span></div>
+    <div class="split-actions">
+     <a class="btn p ord" data-o="Cinematic edit (₹5,000)" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20Cinematic%20edit%20(%E2%82%B95%2C000)">Order this style →</a>
+     <button class="btn s" data-mute="" type="button">🔊 Unmute</button>
+     <button class="btn s" data-fs="" type="button">⛶ Fullscreen</button>
+    </div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-vbuiltin="v1" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="v1" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media">
+    <div class="media-frame"><video id="cv" muted="" loop="" playsinline="" preload="none" data-src="assets/showcase_1019.mp4" poster="assets/showcase_1019_thumb.jpg"></video></div>
+   </div>
+  </article>
+ </div>
+
+ <div class="reels" id="reels">
+  <div class="ey rv" style="transition-delay: 65ms;">Short-form</div>
+  <h2 class="rv kin" data-kin-done="1" style="transition-delay: 130ms;"><span class=""><span class="kword"><span class="tx-silver" style="--wi: 0;">Reels</span></span> <span class="kword"><span class="tx-silver" style="--wi: 1;">that</span></span></span> <span class=""><span class="kword"><span class="tx-3d" style="--wi: 2;">hook</span></span></span></h2>
+  <div class="ph3" id="reelList">
+   <div class="ph" style="opacity: 0; transform: translate3d(120px, 160px, -300px) rotateY(55deg) rotateX(18deg);"><video muted="" loop="" playsinline="" preload="none" data-src="assets/short_form_edit.mp4" poster="assets/short_form_edit_thumb.jpg"></video><div class="pt"><b>Short-Form Edit</b>₹1,000 – ₹2,000</div></div>
+   <div class="ph" style="opacity: 0; transform: translate3d(0px, 130.8px, -300px) rotateY(0deg) rotateX(18deg);"><video muted="" loop="" playsinline="" preload="none" data-src="assets/reel_sample_02.mp4" poster="assets/reel_sample_02_thumb.jpg"></video><div class="pt"><b>Vertical Edit 01</b>₹5,000 package</div></div>
+   <div class="ph" style="opacity: 0; transform: translate3d(-120px, 160px, -300px) rotateY(-55deg) rotateX(18deg);"><video muted="" loop="" playsinline="" preload="none" data-src="assets/reel_sample_03.mp4" poster="assets/reel_sample_03_thumb.jpg"></video><div class="pt"><b>Vertical Edit 02</b>₹5,000 package</div></div>
+  </div>
+ </div>
+
+ <div class="splits" id="ytSplits">
+  <article class="split-card rv" data-vcard="" data-builtin="v2" style="--glow: #8b5cf6; transition-delay: 0ms;">
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">YT</span> YouTube Long-Form</div>
+    <h3 class="kin" data-kin-done="1"><span class=""><span class="kword"><span class="tx-silver" style="--wi: 0;">Stories</span></span> <span class="kword"><span class="tx-silver" style="--wi: 1;">that</span></span></span> <span class=""><span class="kword"><span class="tx-3d" style="--wi: 2;">hold</span></span></span></h3>
+    <p>Narrative-driven long-form editing engineered to keep viewers watching for minutes, not seconds — complete with B-roll rhythm, motion callouts, and audio polish.</p>
+    <div class="split-meta"><span class="pr">Quote on request</span><span class="tag-pill">Long-form</span><span class="tag-pill">Retention pacing</span><span class="tag-pill">Storytelling</span></div>
+    <div class="split-actions">
+     <a class="btn p ord" data-o="YouTube long-form edit" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20YouTube%20long-form%20edit">Get a quote →</a>
+     <button class="btn s" data-mute="" type="button">🔊 Unmute</button>
+     <button class="btn s" data-fs="" type="button">⛶ Fullscreen</button>
+    </div>
+    <div class="card-owner-bar"><button class="btn s mini" data-edit-vbuiltin="v2" type="button">✎ Edit</button><button class="btn s mini" data-hide-builtin="v2" type="button">🗑 Hide Card</button></div>
+   </div>
+   <div class="split-media">
+    <div class="media-frame"><video muted="" loop="" playsinline="" preload="none" data-src="assets/youtube_long_form.mp4" poster="assets/youtube_long_form_thumb.jpg"></video></div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="ring rv" style="transition-delay: 130ms;"><div><img id="pimg" loading="lazy" src="assets/ayush_portrait.jpg" alt="Ayush Mishra" style="transform: scale(1.1) translateY(-430.71px);"></div></div>
+ <div>
+  <div class="ey">Section three · The creator</div>
+  <p class="scrub" id="scrub"><span>Five</span> <span>years</span> <span>of</span> <span>editing</span> <span>practice.</span> <span>I</span> <span>shape</span> <span>raw</span> <span>footage</span> <span>into</span> <span>compelling</span> <span>stories</span> <span>and</span> <span>turn</span> <span>ideas</span> <span>into</span> <span>bold,</span> <span>cinematic</span> <span>visuals</span> <span>built</span> <span>to</span> <span>stand</span> <span>out.</span> <span>Hooks,</span> <span>rhythm,</span> <span>sound</span> <span>design</span> <span>and</span> <span>clean</span> <span>transitions,</span> <span>delivered</span> <span>fast</span> <span>and</span> <span>revised</span> <span>until</span> <span>it’s</span> <span>right.</span></p>
+  <div class="stats rv" style="transition-delay: 0ms;">
+   <div class="st"><strong class="tx-gold" id="aboutYrs" data-n="5" data-s="+">5+</strong><small>Years’ practice</small></div>
+   <div class="st"><strong class="tx-3d" id="pieceCount" data-n="10" data-s="">10</strong><small>Showcase pieces</small></div>
+   <div class="st"><strong class="tx-silver" data-n="100" data-s="%">0</strong><small>Project focus</small></div>
+  </div>
+  <div class="tl" id="skillsList"><span>CapCut</span><span>Canva</span><span>AI-assisted tools</span><span>Color grading</span><span>Sound design</span><span>YouTube / Shorts</span></div>
+ </div>
+</section>
+
+<section class="ct rv" id="contact" style="transition-delay: 65ms;">
+ <div class="ey" id="ctEyebrow">Let’s create your next supernova</div>
+ <h2 class="kin" id="ctHeadline" data-kin-done="1"><span class=""><span class="kword"><span class="tx-silver" style="--wi: 0;">Bold</span></span> <span class="kword"><span class="tx-silver" style="--wi: 1;">edits.</span></span></span><br><span class=""><span class="kword"><span class="tx-3d" style="--wi: 2;">Instant</span></span> <span class="kword"><span class="tx-3d" style="--wi: 3;">impact.</span></span></span></h2>
+ <div class="rt"><div><small>Design starting at</small><strong class="tx-gold" id="pDesignC">₹500+</strong></div><div><small>Video editing starting at</small><strong class="tx-3d" id="pEditC">₹1,000+</strong></div><div><small>Featured edit</small><strong class="tx-silver" id="pFeatC">₹5,000</strong></div></div>
+ <p id="ctName" style="color:var(--ink);font-weight:800;font-size:1.25rem">Ayush Mishra</p>
+ <p>📞 <a class="l" id="ctPhone" href="tel:+919301446471">+91 9301446471</a></p>
+ <p>✉️ <a class="l" id="ctEmail" href="mailto:ayush.shiva.mishra123@gmail.com">ayush.shiva.mishra123@gmail.com</a></p>
+ <p style="margin-top:22px"><a class="btn p ord" data-o="" target="_blank" rel="noopener" href="https://wa.me/919301446471?text=Hi%20AYUSH%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20order%3A%20a%20project">Order on WhatsApp →</a><a class="btn s" id="ctCallBtn" href="tel:+919301446471">Call now</a></p>
+</section>
+<footer id="footerTxt">AYUSH MISHRA · CREATIVE PORTFOLIO · 2026</footer>
+<div id="lb"><img alt=""></div>
+
+<!-- ═════════ OWNER PIN MODAL (Hidden from visitors) ═════════ -->
+<div class="modal-bg" id="pinModal">
+ <div class="pin-box">
+  <div class="ey" style="margin-bottom:8px">Private Owner Access</div>
+  <h3>👑 Unlock Ayush Studio</h3>
+  <p>Enter your secret PIN to manage thumbnails &amp; videos. Default PIN is <b>2026</b>.</p>
+  <input id="pinInput" type="password" inputmode="numeric" placeholder="••••" maxlength="12">
+  <div class="pin-err" id="pinErr"></div>
+  <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+   <button class="btn p" id="pinSubmit" type="button">Unlock</button>
+   <button class="btn s" id="pinCancel" type="button">Cancel</button>
+  </div>
+ </div>
+</div>
+
+<!-- ═════════ DEDICATED FULL-SCREEN OWNER STUDIO PAGE ═════════ -->
+<section id="studioPage" aria-label="Owner Studio" class="">
+ <div class="st-top">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+   <button class="btn s mini" id="stBack" type="button">← Back to Portfolio</button>
+   <b style="font:800 1.1rem var(--hd)">👑 Ayush <span class="g">Creator Studio</span></b>
+  </div>
+  <div class="st-tabs">
+   <button class="st-tab" data-mode="thumb" type="button">🖼 Add Thumbnail / Design</button>
+   <button class="st-tab" data-mode="video" type="button">🎬 Add Video / Reel</button>
+   <button class="st-tab" data-mode="texts" type="button">✏️ Edit Site Texts &amp; Info</button>
+   <button class="st-tab on" data-mode="settings" type="button">⚙ Cloud &amp; Export</button>
+   <button class="btn s mini" id="lockOwnerBtn" type="button">🔒 Lock &amp; Hide</button>
+  </div>
+ </div>
+
+ <!-- TAB 1: THUMBNAIL / DESIGN STUDIO -->
+ <div class="st-grid" id="tabThumb" style="display: none;">
+  <div class="st-panel">
+   <h3 class="tx-rose3d" id="thumbFormTitle">Design or Upload a New Thumbnail</h3>
+   <div class="fld">
+    <label>Image Source (Upload file OR use Editable Frame below)</label>
+    <input id="tFile" type="file" accept="image/*">
+   </div>
+   <div class="fld">
+    <label>Or Asset Path / Image URL (optional)</label>
+    <input id="tUrl" type="text" placeholder="e.g. assets/my_thumbnail.png">
+   </div>
+
+   <div class="frame-designer">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
+     <b style="font-size:.9rem;color:#9d174d">✨ Live Editable 16:9 Thumbnail Frame</b>
+     <label style="font-size:.78rem;font-weight:700;display:flex;align-items:center;gap:6px;cursor:pointer">
+      <input type="checkbox" id="tUseFrame" checked=""> Render text on frame
+     </label>
+    </div>
+    <div class="fld-row">
+     <div class="fld"><label>Frame Headline</label><input id="fTitle" type="text" value="EPIC NEW EDIT"></div>
+     <div class="fld"><label>Corner Badge</label><input id="fBadge" type="text" value="★ HD"></div>
+    </div>
+    <div class="fld-row">
+     <div class="fld"><label>Sub-caption</label><input id="fSub" type="text" value="AYUSH MISHRA VISUALS"></div>
+     <div class="fld">
+      <label>Frame Text Style</label>
+      <select id="fTextStyle">
+       <option value="gold">Metallic Gold</option>
+       <option value="silver">Chrome Silver</option>
+       <option value="rainbow">Pink-Rainbow</option>
+       <option value="white">Crisp White</option>
+      </select>
+     </div>
+    </div>
+    <div class="fld" style="margin-bottom:0">
+     <label>Frame Background Palette (used if no photo uploaded)</label>
+     <select id="fBgStyle">
+      <option value="pink-red">Pink × Rose Red Glow</option>
+      <option value="rainbow">Pink × Purple × Blue Rainbow</option>
+      <option value="sunset">Gold × Pink × Coral</option>
+      <option value="royal">Violet × Blue Neon</option>
+     </select>
+    </div>
+   </div>
+
+   <div class="fld-row" style="margin-top:14px">
+    <div class="fld"><label>Card Kicker / Label</label><input id="tKicker" type="text" value="Thumbnail Design"></div>
+    <div class="fld"><label>Price</label><input id="tPrice" type="text" value="₹1,000"></div>
+   </div>
+   <div class="fld"><label>Project Title</label><input id="tTitle" type="text" value="Custom Thumbnail Showcase"></div>
+   <div class="fld"><label>Details / Description</label><textarea id="tDesc">Bold custom thumbnail crafted with vibrant color contrast, 3D typography and clean visual hierarchy.</textarea></div>
+   <div class="fld"><label>Tags (comma separated)</label><input id="tTags" type="text" value="16:9 thumbnail, 3D text, Vibrant glow"></div>
+   <div class="fld">
+    <label>Card Glow Color</label>
+    <div class="swatches" id="tSwatches">
+     <button class="sw on" data-col="#ff3b9a" style="background:#ff3b9a" type="button"></button>
+     <button class="sw" data-col="#ff2e55" style="background:#ff2e55" type="button"></button>
+     <button class="sw" data-col="#8b5cf6" style="background:#8b5cf6" type="button"></button>
+     <button class="sw" data-col="#38bdf8" style="background:#38bdf8" type="button"></button>
+     <button class="sw" data-col="#f59e0b" style="background:#f59e0b" type="button"></button>
+    </div>
+   </div>
+   <button class="btn p" id="saveThumbBtn" type="button">✓ Publish Thumbnail to Portfolio</button>
+  </div>
+
+  <div class="st-panel st-preview-wrap">
+   <h3 class="tx-3d">Live Thumbnail Frame Preview</h3>
+   <div class="st-canvas-box"><canvas id="thumbCanvas" width="1280" height="720"></canvas></div>
+   <p style="font-size:.88rem;color:var(--mu)">Click <b>Publish Thumbnail to Portfolio</b> to add this card live into your Design Universe. You can add unlimited thumbnails &amp; edit or remove them anytime.</p>
+  </div>
+ </div>
+
+ <!-- TAB 2: VIDEO STUDIO -->
+ <div class="st-grid" id="tabVideo" style="display:none">
+  <div class="st-panel">
+   <h3 class="tx-3d">Add a New Video or Reel</h3>
+   <div class="fld">
+    <label>Video Layout Type</label>
+    <select id="vKind">
+     <option value="split">16:9 Side-by-Side Showcase (Details Left · Video Right)</option>
+     <option value="reel">9:16 Vertical Reel (Added to Reels Showcase)</option>
+    </select>
+   </div>
+   <div class="fld"><label>Upload Video File (.mp4 / .webm)</label><input id="vFile" type="file" accept="video/*"></div>
+   <div class="fld"><label>Or Asset Path / Video URL (e.g. assets/new_edit.mp4)</label><input id="vUrl" type="text" placeholder="assets/my_new_edit.mp4"></div>
+   <div class="fld"><label>Optional Poster Thumbnail Image</label><input id="vPosterFile" type="file" accept="image/*"></div>
+   <div class="fld-row">
+    <div class="fld"><label>Category / Kicker</label><input id="vKicker" type="text" value="Video Edit"></div>
+    <div class="fld"><label>Price</label><input id="vPrice" type="text" value="₹2,500"></div>
+   </div>
+   <div class="fld"><label>Video Title</label><input id="vTitle" type="text" value="Cinematic Motion Edit"></div>
+   <div class="fld"><label>Details / Description</label><textarea id="vDesc">Clean beat-synced edit with kinetic captions, seamless transitions and rich color grading.</textarea></div>
+   <div class="fld"><label>Tags (comma separated)</label><input id="vTags" type="text" value="Full-HD, Color grade, Sound design"></div>
+   <div class="fld">
+    <label>Glow Color</label>
+    <div class="swatches" id="vSwatches">
+     <button class="sw on" data-col="#ff3b9a" style="background:#ff3b9a" type="button"></button>
+     <button class="sw" data-col="#ff2e55" style="background:#ff2e55" type="button"></button>
+     <button class="sw" data-col="#8b5cf6" style="background:#8b5cf6" type="button"></button>
+     <button class="sw" data-col="#38bdf8" style="background:#38bdf8" type="button"></button>
+     <button class="sw" data-col="#f59e0b" style="background:#f59e0b" type="button"></button>
+    </div>
+   </div>
+   <button class="btn p" id="saveVideoBtn" type="button">✓ Publish Video to Portfolio</button>
+  </div>
+
+  <div class="st-panel st-preview-wrap">
+   <h3 class="tx-gold">Live Video Preview</h3>
+   <div class="media-frame" style="margin-bottom:16px">
+    <video id="vPreview" controls="" muted="" loop="" playsinline="" style="width:100%;aspect-ratio:16/9;object-fit:cover;background:#fce7f3"></video>
+   </div>
+   <p style="font-size:.88rem;color:var(--mu)">Uploaded videos are stored locally in IndexedDB so playback stays smooth and fast without lag.</p>
+  </div>
+ </div>
+
+ <!-- TAB 3: EDIT ALL SITE TEXTS & INFO -->
+ <div class="st-grid" id="tabTexts" style="display:none">
+  <div class="st-panel">
+   <h3 class="tx-rose3d">✏️ Edit Your Name, Role &amp; Hero Info</h3>
+   <div class="fld-row">
+    <div class="fld"><label>First Name (Hero &amp; Logo)</label><input id="eFirst" type="text" value="AYUSH"></div>
+    <div class="fld"><label>Last Name (Hero &amp; Logo)</label><input id="eLast" type="text" value="MISHRA"></div>
+   </div>
+   <div class="fld-row">
+    <div class="fld"><label>Role Left Part</label><input id="eRole1" type="text" value="Video Editor"></div>
+    <div class="fld"><label>Role Highlight Part</label><input id="eRole2" type="text" value="Visual Designer"></div>
+   </div>
+   <div class="fld-row">
+    <div class="fld"><label>Top Availability Badge</label><input id="eBadge" type="text" value="Available for projects · 2026"></div>
+    <div class="fld"><label>Years of Experience (Number)</label><input id="eYears" type="number" min="1" max="50" value="5"></div>
+   </div>
+   <div class="fld"><label>Design Universe Subtitle</label><textarea id="eDesignSub">Visual directions crafted with vibrant color, contrast and clean hierarchy — details on the left, full artwork on the right.</textarea></div>
+   <div class="fld"><label>Video Showcase Subtitle</label><textarea id="eVideoSub">Every featured edit sits side-by-side with its breakdown and plays automatically as you scroll into view.</textarea></div>
+  </div>
+
+  <div class="st-panel">
+   <h3 class="tx-gold">📝 About, Pricing &amp; Contact Details</h3>
+   <div class="fld"><label>About Bio Text</label><textarea id="eBio" style="min-height:105px">Five years of editing practice. I shape raw footage into compelling stories and turn ideas into bold, cinematic visuals built to stand out. Hooks, rhythm, sound design and clean transitions, delivered fast and revised until it’s right.</textarea></div>
+   <div class="fld"><label>Skills / Tools (comma separated)</label><input id="eSkills" type="text" value="CapCut, Canva, AI-assisted tools, Color grading, Sound design, YouTube / Shorts"></div>
+   <div class="fld-row" style="grid-template-columns:repeat(3,1fr)">
+    <div class="fld"><label>Designs From</label><input id="ePDesign" type="text" value="₹500"></div>
+    <div class="fld"><label>Edits From</label><input id="ePEdit" type="text" value="₹1,000"></div>
+    <div class="fld"><label>Featured Edit</label><input id="ePFeat" type="text" value="₹5,000"></div>
+   </div>
+   <div class="fld-row">
+    <div class="fld"><label>Phone / WhatsApp (+91...)</label><input id="ePhone" type="text" value="+91 9301446471"></div>
+    <div class="fld"><label>Email Address</label><input id="eEmail" type="email" value="ayush.shiva.mishra123@gmail.com"></div>
+   </div>
+   <div class="fld"><label>Footer Text</label><input id="eFooter" type="text" value="AYUSH MISHRA · CREATIVE PORTFOLIO · 2026"></div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap">
+    <button class="btn p" id="saveSiteTextsBtn" type="button">✓ Save &amp; Publish Site Texts</button>
+    <button class="btn s" id="resetSiteTextsBtn" type="button">↺ Reset Default Texts</button>
+   </div>
+  </div>
+ </div>
+
+ <!-- TAB 4: CLOUD & SETTINGS -->
+ <div class="st-grid" id="tabSettings" style="display: grid;">
+  <div class="st-panel">
+   <h3 class="tx-gold">☁️ Cloud Permanent Sync (Supabase)</h3>
+   <div id="cloudStatusBadge" style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 99px; background: rgb(220, 252, 231); color: rgb(22, 101, 52); font: 800 .8rem var(--bd); margin-bottom: 14px;">🟢 Cloud Connected · Signed in as ayush.shiva.mishra123@gmail.com</div>
+   <div class="fld">
+    <label>1. Supabase Project URL</label>
+    <input id="sbUrl" type="url" placeholder="https://your-project-id.supabase.co">
+   </div>
+   <div class="fld">
+    <label>2. Supabase Publishable Key (or Legacy Anon Key)</label>
+    <input id="sbKey" type="text" placeholder="sb_publishable_... or eyJhbGciOiJIUzI1NiIs...">
+   </div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px">
+    <button class="btn p mini" id="saveCloudCfgBtn" type="button">Save Cloud Keys</button>
+    <button class="btn s mini" id="copySqlBtn" type="button">📋 Copy Setup SQL</button>
+   </div>
+   <div class="frame-designer" style="margin-top:0;margin-bottom:16px">
+    <b style="display:block;font-size:.88rem;color:#9d174d;margin-bottom:10px">3. Owner Cloud Sign-In (Required to upload live)</b>
+    <div class="fld-row">
+     <div class="fld" style="margin-bottom:8px"><label>Admin Email</label><input id="sbEmail" type="email" placeholder="ayush@gmail.com"></div>
+     <div class="fld" style="margin-bottom:8px"><label>Admin Password</label><input id="sbPass" type="password" placeholder="••••••••"></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+     <button class="btn p mini" id="sbLoginBtn" type="button">Sign In to Cloud</button>
+     <button class="btn s mini" id="sbLogoutBtn" type="button" style="display: inline-flex;">Sign Out</button>
+    </div>
+    <div id="sbAuthMsg" style="font-size:.82rem;font-weight:700;margin-top:8px;color:var(--mu)">Ready! Every publish saves permanently to Cloud for all visitors.</div>
+   </div>
+   <div class="fld">
+    <label>Change Studio Lock PIN (Default: 2026)</label>
+    <div style="display:flex;gap:10px">
+     <input id="newPinInput" type="password" inputmode="numeric" placeholder="Enter new PIN">
+     <button class="btn s mini" id="savePinBtn" type="button">Update PIN</button>
+    </div>
+   </div>
+  </div>
+  <div class="st-panel">
+   <h3 class="tx-rose3d">🚀 One-Time Setup &amp; Hosting</h3>
+   <p style="color:var(--mu);font-size:.92rem;margin-bottom:12px">
+    <b>Step 1:</b> Create a free project at <b>supabase.com</b>.<br>
+    <b>Step 2:</b> Click <b>📋 Copy Setup SQL</b> on the left, paste it in Supabase <b>SQL Editor → Run</b>.<br>
+    <b>Step 3:</b> In Supabase <b>Authentication → Users</b>, create 1 user with your email &amp; password.<br>
+    <b>Step 4:</b> Paste your Project URL &amp; Anon Key on the left, click <b>Save Cloud Keys</b>, then click <b>⬇ Download Updated index.html</b> below once and upload it to your hosting (Netlify / Vercel / GitHub Pages).
+   </p>
+   <p style="color:var(--mu);font-size:.92rem;margin-bottom:16px">
+    After that one-time step, every thumbnail or video (&lt; 50MB) you publish here goes straight to Cloud and appears permanently for every visitor worldwide!
+   </p>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
+    <button class="btn p" id="exportHtmlBtn2" type="button">⬇ Download Updated index.html</button>
+    <button class="btn s" id="resetCustomBtn" type="button">↺ Clear Local Cache</button>
+   </div>
+   <p style="color:var(--ink);font-size:.92rem;font-weight:700" id="studioStats">Custom thumbnails added: 0 · Custom videos/reels added: 1 · Total live portfolio pieces: 10</p>
+  </div>
+ </div>
+</section>
+
+<script id="cloud-config" type="application/json">{"url":"https://siivtmlmcbzmzeqlxvdg.supabase.co","anonKey":"sb_publishable_DhRc1P5O0JdJf_ljjA8EtA_PFvqA-Gx"}</script>
+<script id="baked-data" type="application/json">{"designs":[],"videos":[{"id":"v_1796104601500","kind":"reel","kicker":"Video Edit","title":"Cinematic Motion Edit","desc":"Clean beat-synced edit with kinetic captions, seamless transitions and rich color grading.","price":"₹2,500","tags":["Full-HD","Color grade","Sound design"],"color":"#38bdf8","videoUrl":"https://siivtmlmcbzmzeqlxvdg.supabase.co/storage/v1/object/public/portfolio-media/1796104586674_of1ldz.mp4","posterUrl":""}],"hiddenBuiltins":[],"site":{},"overrides":{}}</script>
+<script>
+// auto-detect where the media lives: assets/ folder, or the same folder as this page
+(function(){const t=new Image();t.onerror=()=>{const fix=()=>document.querySelectorAll('[src],[poster],[data-src]').forEach(e=>['src','poster','data-src'].forEach(a=>{const v=e.getAttribute(a);if(v&&v.startsWith('assets/'))e.setAttribute(a,v.slice(7))}));document.readyState==='loading'?document.addEventListener('DOMContentLoaded',fix):fix()};t.src='assets/ayush_portrait.jpg'})();
+</script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],cl=(v,a,b)=>Math.min(b,Math.max(a,v)),ease=t=>1-Math.pow(1-t,3);
+let PH='919301446471',OWNER_NAME='Ayush';
+let state={designs:[],videos:[],hiddenBuiltins:[],site:{},overrides:{}};
+const wa=t=>'https://wa.me/'+PH+'?text='+encodeURIComponent(t);
+function bindOrders(root=document){
+ $$('.ord',root).forEach(a=>a.href=wa(`Hi ${OWNER_NAME}, I saw your portfolio and want to order: `+(a.dataset.o||'a project')));
+ $('#wa').href=wa(`Hi ${OWNER_NAME}, I saw your portfolio and want to place an order.`);
+}
+bindOrders();
+
+// kinetic word-by-word animation prep (preserves gradient/3D classes on innermost span)
+function prepKinetic(el){
+ if(el.dataset.kinDone)return;
+ el.dataset.kinDone='1';
+ let wi=0;
+ const wrap=(node,cls)=>{
+  [...node.childNodes].forEach(ch=>{
+   if(ch.nodeType===3){
+    const frag=document.createDocumentFragment();
+    ch.textContent.split(/(\s+)/).forEach(part=>{
+     if(!part)return;
+     if(/^\s+$/.test(part)){frag.appendChild(document.createTextNode(part));return}
+     const outer=document.createElement('span');outer.className='kword';
+     const inner=document.createElement('span');inner.style.setProperty('--wi',wi++);inner.textContent=part;
+     if(cls)inner.className=cls;
+     outer.appendChild(inner);frag.appendChild(outer);
+    });
+    node.replaceChild(frag,ch);
+   }else if(ch.nodeType===1&&ch.tagName!=='BR'){
+    const keep=['g','tx-gold','tx-silver','tx-3d','tx-rose3d'].filter(c=>ch.classList.contains(c));
+    keep.forEach(c=>ch.classList.remove(c));
+    const nextCls=[cls,...keep].filter(Boolean).join(' ');
+    wrap(ch,nextCls);
+   }
+  });
+ };
+ wrap(el,'');
+}
+$$('.kin').forEach(prepKinetic);
+
+const m='<span class="tx-3d">REELS</span><em>✦</em><span class="tx-gold">SHORTS</span><em>✦</em><span class="g">YOUTUBE EDITS</span><em>✦</em><span class="tx-silver">THUMBNAILS</span><em>✦</em><span class="tx-3d">BANNERS</span><em>✦</em><span class="tx-gold">COLOR GRADING</span><em>✦</em>';
+$('#mq').innerHTML=m+m;
+const sc=$('#scrub');
+let words=[];
+function setScrubText(txt){
+ sc.textContent=txt;
+ sc.innerHTML=sc.textContent.split(' ').map(w=>'<span>'+w+'</span>').join(' ');
+ words=$$('span',sc);
+}
+setScrubText(sc.textContent);
+
+// reveals & counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;
+ e.target.classList.add('in');io.unobserve(e.target);
+ $$('[data-n]',e.target).forEach(n=>{const t=+n.dataset.n,s=n.dataset.s,t0=performance.now();(function f(now){const q=Math.min((now-t0)/1400,1);n.textContent=Math.round(t*(1-Math.pow(1-q,3)))+s;if(q<1)requestAnimationFrame(f)})(t0)});
+}),{threshold:.14});
+$$('.rv,.kin').forEach((e,i)=>{if(e.classList.contains('rv'))e.style.transitionDelay=(i%3)*65+'ms';io.observe(e)});
+
+// video: lazy load near viewport, play only when visible
+const ld=v=>{if(v.dataset.src){v.src=v.dataset.src;delete v.dataset.src}};
+const near=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&ld(e.target)),{rootMargin:'120% 0px'});
+const play=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){ld(v);v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+function attachVideo(card){
+ const v=$('video',card);if(!v)return;
+ near.observe(v);play.observe(v);
+ const mb=$('[data-mute]',card),fb=$('[data-fs]',card);
+ if(mb)mb.onclick=function(){v.muted=!v.muted;this.textContent=v.muted?'🔊 Unmute':'🔇 Mute'};
+ if(fb)fb.onclick=()=>{v.controls=true;(v.requestFullscreen||v.webkitEnterFullscreen).call(v)};
+}
+$$('video').forEach(v=>{near.observe(v);play.observe(v)});
+$$('[data-vcard]').forEach(attachVideo);
+
+const lb=$('#lb');
+function bindLightbox(root=document){
+ $$('[data-lb]',root).forEach(f=>f.onclick=()=>{$('img',lb).src=$('img',f).src;lb.classList.add('on')});
+}
+bindLightbox();
+lb.onclick=()=>lb.classList.remove('on');
+addEventListener('keydown',e=>e.key==='Escape'&&lb.classList.remove('on'));
+
+/* ═════════ HERO · giant name behind portrait ═════════ */
+const root=$('#top'),fig=$('#fig'),nmc=$('#nmc'),nmf=$('#nmf'),nml=$('#nml'),spot=$('#spot'),ish=$('#ish'),chipEls=[$('#c1'),$('#c2')],spin=$('#spin'),rg=$('#rg'),chs=$$('.ch'),dots=$$('#idots b'),ia=$$('.ia'),yrs=$('#yrs'),fimg=$('#fimg');
+const PORT=matchMedia('(max-width:760px),(max-aspect-ratio:19/20)'),FINE=matchMedia('(hover:hover) and (pointer:fine)'),GLOW=['#ff5ca8','#a855f7','#ff2e55','#38bdf8'];
+const mkName=()=>['AYUSH','MISHRA'].map((w,k)=>'<div class="w w'+(k+1)+'">'+[...w].map((c,i)=>'<span class="l" style="--i:'+(i+k*5)+'">'+c+'</span>').join('')+'</div>').join('');
+nmf.innerHTML=nml.innerHTML=mkName();
+const lets=()=>$$('.l',nmf),w1s=()=>$$('.w1',nmc),w2s=()=>$$('.w2',nmc);let FS=100,lx=[],lastCh=-1,mox=0,moy=0,tmx=0,tmy=0,pmv=0;
+let heroFirst='AYUSH',heroLast='MISHRA';
+const mkNameParts=()=>[heroFirst,heroLast].map((w,k)=>'<div class="w w'+(k+1)+'">'+[...w].map((c,i)=>'<span class="l" style="--i:'+(i+k*5)+'">'+c+'</span>').join('')+'</div>').join('');
+function rebuildHeroName(f,l){
+ heroFirst=(f||'AYUSH').toUpperCase();heroLast=(l||'MISHRA').toUpperCase();
+ nmf.innerHTML=nml.innerHTML=mkNameParts();
+ fit();heroFrame();
+}
+function fit(){
+ const vw=innerWidth,vh=innerHeight,port=PORT.matches;root.classList.toggle('vert',port);
+ nmc.style.setProperty('--fs','100px');
+ const ws=$$('.w',nmf),nat=port?Math.max(...ws.map(w=>w.offsetWidth)):nmf.offsetWidth;
+ FS=Math.min(100*vw*(port?.97:.99)/nat,port?vw:vh*.4);
+ nmc.style.setProperty('--fs',FS+'px');
+ nmf.style.setProperty('--W',Math.round(Math.max(nmf.offsetWidth,vw*.7))+'px');
+ lx=lets().map(l=>{const x=nmf.offsetLeft+l.offsetParent.offsetLeft+l.offsetLeft;l.style.setProperty('--x',(l.offsetParent.offsetLeft+l.offsetLeft)+'px');return x+l.offsetWidth/2});
+ let hx=0;if(!port){const a=ws[0],b=ws[1];hx=nmf.offsetLeft+(a.offsetLeft+a.offsetWidth+b.offsetLeft)/2-vw/2}
+ root.style.setProperty('--hx',hx+'px');
+ if(port){const capB=nmc.offsetTop+nmf.offsetHeight-.15*FS;root.style.setProperty('--fh',cl(vh*1.015-(capB-.08*FS),vh*.4,Math.min(vh*.75,vw*1.28))+'px')}else root.style.removeProperty('--fh');
+ try{const st=$('.spin text');st.style.letterSpacing='0px';const len=st.getComputedTextLength();if(len>0)st.style.letterSpacing=Math.max(0,(288-len)/st.textContent.length)+'px'}catch(e){}
+}
+function heroFrame(){
+ const vh=innerHeight,vw=innerWidth,port=PORT.matches,r=root.getBoundingClientRect();
+ if(r.bottom<-80||r.top>vh+80)return;
+ const p=cl(-r.top/(r.height-vh),0,1),y=scrollY;
+ const e1=ease(cl(p/.22,0,1)),e2=ease(cl((p-.13)/.2,0,1)),ec=ease(cl((p-.05)/.17,0,1));
+ const sp=e1*(port?.24:.1)*vw,drift=cl((p-.2)/.8,0,1)*vw*(port?.28:.3);
+ w1s().forEach(w=>w.style.transform='translate3d('+(-sp)+'px,0,0)');w2s().forEach(w=>w.style.transform='translate3d('+sp+'px,0,0)');
+ nmc.style.transform='translate3d('+(mox*18-drift)+'px,'+(-e1*vh*.02+moy*8)+'px,0) scale('+(1+e1*.2)+')';
+ nmf.style.opacity=1-ec;nml.style.opacity=ec*.9;
+ nmf.style.setProperty('--gp',(y*.55+mox*vw*.1)+'px');
+ if(FINE.matches&&!port){const k0=1-cl(p/.12,0,1),mxp=(mox+1)/2*vw,amp=FS*.075*k0,s2=2*(FS*.5)*(FS*.5);lets().forEach((l,i)=>{const d=mxp-lx[i];l.style.translate=k0>0?'0 '+(-Math.exp(-d*d/s2)*amp)+'px':'0 0'})}
+ const s=1+e1*(port?.3:.26)-(port?0:e2*.1),tx=(port?0:e2*vw*.19)-mox*10,ty=port?-e2*vh*.165:e1*vh*.01;
+ fig.style.transform='perspective(1400px) translate3d('+tx+'px,'+ty+'px,0) scale('+s+') rotateY('+(mox*3)+'deg)';
+ spot.style.transform='translate3d('+(tx*.9)+'px,'+(ty*.6)+'px,0) scale('+(1+e1*.25)+')';
+ ish.style.opacity=cl((p-.18)/.15,0,1);
+ const fo=1-cl(p/.1,0,1);ia.forEach(x=>x.style.opacity=fo);
+ const fo2=1-cl(p/.12,0,1);chipEls.forEach((c,i)=>{c.style.opacity=fo2;c.style.transform='translate3d('+(-mox*(22+i*14))+'px,'+(-moy*12-e1*(i?-50:50))+'px,0)'});
+ spin.style.opacity=fo2;rg.style.transform='rotate('+(y*.4)+'deg)';
+ let act=-1;
+ chs.forEach((c,i)=>{const a=.3+i*.16,inn=cl((p-a)/.05,0,1),out=i<3?cl((p-a-.13)/.04,0,1):0,o=inn*(1-out);c.style.opacity=o;c.style.transform='translate3d(0,'+((1-inn)*70-out*70)+'px,0)';c.style.pointerEvents=o>.6?'auto':'none';dots[i].classList.toggle('on',o>.5);if(o>.5)act=i});
+ if(act!==lastCh){lastCh=act;spot.style.setProperty('--sc',GLOW[Math.max(act,0)])}
+ const yrTarget=Number(state?.site?.years)||5;
+ yrs.textContent=Math.round(yrTarget*ease(cl((p-.46)/.07,0,1)));
+}
+function pmove(){mox+=(tmx-mox)*.08;moy+=(tmy-moy)*.08;heroFrame();if(Math.abs(tmx-mox)>.002||Math.abs(tmy-moy)>.002)requestAnimationFrame(pmove);else pmv=0}
+addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;tmx=e.clientX/innerWidth*2-1;tmy=e.clientY/innerHeight*2-1;if(!pmv){pmv=1;requestAnimationFrame(pmove)}},{passive:true});
+fit();
+addEventListener('resize',()=>{fit();heroFrame()});
+Promise.race([Promise.all([document.fonts?document.fonts.ready:0,fimg.decode?fimg.decode().catch(()=>0):0]),new Promise(r=>setTimeout(r,2500))]).then(()=>{fit();heroFrame();root.classList.add('go');setTimeout(()=>root.classList.add('done'),3400)});
+
+// scroll loop
+const reels=$('#reels'),bar=$('#bar'),orbs=$$('.orb'),pimg=$('#pimg');let busy=0;
+function frame(){
+ busy=0;const vh=innerHeight,y=scrollY,mx=document.documentElement.scrollHeight-vh;
+ bar.style.transform='scaleX('+(mx>0?y/mx:0)+')';
+ orbs.forEach((o,i)=>o.style.transform='translate3d(0,'+(y*(.04+i*.02))+'px,0)');
+ heroFrame();
+ const ph=$$('.ph');
+ const q=cl((vh-reels.getBoundingClientRect().top)/(vh*1.05),0,1);
+ ph.forEach((el,i)=>{const r=ease(cl(q*1.7-i*.28,0,1)),d=i-1;el.style.opacity=r;el.style.transform='translate3d('+(d*-120*(1-r))+'px,'+((1-r)*160+(i==1?-vh*.04:0))+'px,'+(-300*(1-r))+'px) rotateY('+(d*-55*(1-r))+'deg) rotateX('+((1-r)*18)+'deg)'});
+ const sr=sc.getBoundingClientRect(),sp=cl((vh*.8-sr.top)/(vh*.55),0,1);
+ words.forEach((w,i)=>w.classList.toggle('on',i/words.length<sp));
+ const ir=pimg.getBoundingClientRect();
+ pimg.style.transform='scale(1.1) translateY('+((ir.top+ir.height/2-vh/2)*-.05)+'px)';
+}
+addEventListener('scroll',()=>{busy||(busy=requestAnimationFrame(frame))},{passive:true});addEventListener('resize',frame);frame();
+
+/* ═════════ OWNER-ONLY STUDIO, CLOUD SYNC (SUPABASE) & UNLIMITED MEDIA ENGINE ═════════ */
+const DB_NAME='ayush_portfolio_db',STORE='state',PIN_KEY='ayush_owner_pin',SES_KEY='ayush_owner_active',CLOUD_CFG_KEY='ayush_cloud_cfg',CLOUD_AUTH_KEY='ayush_cloud_auth';
+let editingId=null,editingBuiltinId=null,editingVideoBuiltinId=null,uploadedImgData='',uploadedImgBlob=null,uploadedVideoBlob=null,uploadedVideoUrl='',uploadedPosterUrl='',uploadedPosterBlob=null;
+
+const SETUP_SQL=`-- Run this once in Supabase -> SQL Editor
+create table if not exists public.portfolio_items (
+  id text primary key,
+  kind text not null,
+  kicker text,
+  title text not null,
+  description text,
+  price text,
+  tags jsonb default '[]'::jsonb,
+  color text default '#ff3b9a',
+  media_url text not null,
+  poster_url text,
+  created_at timestamptz default now()
+);
+create table if not exists public.portfolio_hidden (
+  id text primary key
+);
+grant usage on schema public to anon, authenticated;
+grant select on public.portfolio_items to anon;
+grant select, insert, update, delete on public.portfolio_items to authenticated;
+grant select on public.portfolio_hidden to anon;
+grant select, insert, update, delete on public.portfolio_hidden to authenticated;
+alter table public.portfolio_items enable row level security;
+alter table public.portfolio_hidden enable row level security;
+drop policy if exists "Public read items" on public.portfolio_items;
+drop policy if exists "Owner write items" on public.portfolio_items;
+drop policy if exists "Public read hidden" on public.portfolio_hidden;
+drop policy if exists "Owner write hidden" on public.portfolio_hidden;
+create policy "Public read items" on public.portfolio_items for select using (true);
+create policy "Owner write items" on public.portfolio_items for all using (auth.role() = 'authenticated') with check (auth.role() = 'authenticated');
+create policy "Public read hidden" on public.portfolio_hidden for select using (true);
+create policy "Owner write hidden" on public.portfolio_hidden for all using (auth.role() = 'authenticated') with check (auth.role() = 'authenticated');
+insert into storage.buckets (id, name, public) values ('portfolio-media', 'portfolio-media', true) on conflict (id) do nothing;
+drop policy if exists "Public view media" on storage.objects;
+drop policy if exists "Owner upload media" on storage.objects;
+drop policy if exists "Owner update media" on storage.objects;
+drop policy if exists "Owner delete media" on storage.objects;
+create policy "Public view media" on storage.objects for select using (bucket_id = 'portfolio-media');
+create policy "Owner upload media" on storage.objects for insert with check (bucket_id = 'portfolio-media' and auth.role() = 'authenticated');
+create policy "Owner update media" on storage.objects for update using (bucket_id = 'portfolio-media' and auth.role() = 'authenticated');
+create policy "Owner delete media" on storage.objects for delete using (bucket_id = 'portfolio-media' and auth.role() = 'authenticated');`;
+
+function getCloudCfg(){
+ let baked={url:'',anonKey:''};
+ try{baked=JSON.parse($('#cloud-config').textContent||'{}')}catch(e){}
+ try{
+  const ls=JSON.parse(localStorage.getItem(CLOUD_CFG_KEY)||'{}');
+  return{url:(ls.url||baked.url||'').replace(/\/+$/,''),anonKey:ls.anonKey||baked.anonKey||''};
+ }catch(e){return{url:(baked.url||'').replace(/\/+$/,''),anonKey:baked.anonKey||''}}
+}
+function getCloudAuth(){try{return JSON.parse(localStorage.getItem(CLOUD_AUTH_KEY)||'null')}catch(e){return null}}
+function setCloudAuth(a){try{if(a)localStorage.setItem(CLOUD_AUTH_KEY,JSON.stringify(a));else localStorage.removeItem(CLOUD_AUTH_KEY)}catch(e){}updateCloudUI()}
+function isCloudReady(){const c=getCloudCfg();return !!(c.url&&c.anonKey)}
+
+async function ensureCloudToken(){
+ const c=getCloudCfg(),auth=getCloudAuth();
+ if(!c.url||!c.anonKey||!auth||!auth.access_token)return null;
+ if(auth.expires_at&&Date.now()<auth.expires_at-60000)return auth.access_token;
+ if(!auth.refresh_token)return auth.access_token;
+ try{
+  const r=await fetch(`${c.url}/auth/v1/token?grant_type=refresh_token`,{
+   method:'POST',
+   headers:{'apikey':c.anonKey,'Content-Type':'application/json'},
+   body:JSON.stringify({refresh_token:auth.refresh_token})
+  });
+  if(!r.ok)throw new Error('Session expired');
+  const d=await r.json();
+  setCloudAuth({access_token:d.access_token,refresh_token:d.refresh_token,email:d.user?.email||auth.email,expires_at:Date.now()+(d.expires_in||3600)*1000});
+  return d.access_token;
+ }catch(e){setCloudAuth(null);return null}
+}
+
+async function cloudFetchItems(){
+ const c=getCloudCfg();
+ if(!c.url||!c.anonKey)return false;
+ const hdrs={'apikey':c.anonKey};
+ if(c.anonKey.startsWith('eyJ'))hdrs['Authorization']=`Bearer ${c.anonKey}`;
+ try{
+  const [r1,r2]=await Promise.all([
+   fetch(`${c.url}/rest/v1/portfolio_items?select=*&order=created_at.asc`,{headers:hdrs}),
+   fetch(`${c.url}/rest/v1/portfolio_hidden?select=id`,{headers:hdrs})
+  ]);
+  if(!r1.ok)return false;
+  const rows=await r1.json();
+  const hid=r2.ok?await r2.json():[];
+  const settingsRow=rows.find(x=>x.id==='__site_settings__');
+  if(settingsRow&&settingsRow.description){
+   try{
+    const parsed=JSON.parse(settingsRow.description);
+    if(parsed.site)state.site=parsed.site;
+    if(parsed.overrides)state.overrides=parsed.overrides;
+   }catch(e){}
+  }
+  state.designs=rows.filter(x=>x.kind==='design').map(x=>({
+   id:x.id,kicker:x.kicker,title:x.title,desc:x.description,price:x.price,tags:x.tags||[],color:x.color,imgSrc:x.media_url
+  }));
+  state.videos=rows.filter(x=>x.kind==='split'||x.kind==='reel').map(x=>({
+   id:x.id,kind:x.kind,kicker:x.kicker,title:x.title,desc:x.description,price:x.price,tags:x.tags||[],color:x.color,videoUrl:x.media_url,posterUrl:x.poster_url||''
+  }));
+  state.hiddenBuiltins=hid.map(x=>x.id);
+  return true;
+ }catch(e){return false}
+}
+
+async function cloudUploadFile(blob,ext){
+ const c=getCloudCfg(),tok=await ensureCloudToken();
+ if(!tok)throw new Error('Please sign in to Cloud inside Settings first.');
+ if(blob.size>50*1024*1024)throw new Error('File is over 50 MB (Supabase free limit). Compress under 50 MB or paste a URL.');
+ const fname=`${Date.now()}_${Math.random().toString(36).slice(2,8)}.${ext}`;
+ const up=await fetch(`${c.url}/storage/v1/object/portfolio-media/${fname}`,{
+  method:'POST',
+  headers:{'apikey':c.anonKey,'Authorization':`Bearer ${tok}`,'Content-Type':blob.type||'application/octet-stream','x-upsert':'true'},
+  body:blob
+ });
+ if(!up.ok){const txt=await up.text();throw new Error('Upload failed: '+txt)}
+ return `${c.url}/storage/v1/object/public/portfolio-media/${fname}`;
+}
+
+async function cloudUpsertItem(row){
+ const c=getCloudCfg(),tok=await ensureCloudToken();
+ if(!tok)throw new Error('Please sign in to Cloud inside Settings first.');
+ const r=await fetch(`${c.url}/rest/v1/portfolio_items`,{
+  method:'POST',
+  headers:{'apikey':c.anonKey,'Authorization':`Bearer ${tok}`,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates,return=representation'},
+  body:JSON.stringify(row)
+ });
+ if(!r.ok)throw new Error(await r.text());
+}
+
+async function cloudDeleteItem(id){
+ const c=getCloudCfg(),tok=await ensureCloudToken();
+ if(!tok)return false;
+ const r=await fetch(`${c.url}/rest/v1/portfolio_items?id=eq.${encodeURIComponent(id)}`,{
+  method:'DELETE',
+  headers:{'apikey':c.anonKey,'Authorization':`Bearer ${tok}`}
+ });
+ return r.ok;
+}
+
+async function cloudHideBuiltin(id){
+ const c=getCloudCfg(),tok=await ensureCloudToken();
+ if(!tok)return false;
+ const r=await fetch(`${c.url}/rest/v1/portfolio_hidden`,{
+  method:'POST',
+  headers:{'apikey':c.anonKey,'Authorization':`Bearer ${tok}`,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},
+  body:JSON.stringify({id})
+ });
+ return r.ok;
+}
+
+function updateCloudUI(){
+ const cfg=getCloudCfg(),auth=getCloudAuth();
+ if($('#sbUrl'))$('#sbUrl').value=cfg.url;
+ if($('#sbKey'))$('#sbKey').value=cfg.anonKey;
+ const badge=$('#cloudStatusBadge'),outBtn=$('#sbLogoutBtn'),msg=$('#sbAuthMsg');
+ if(!badge)return;
+ if(cfg.url&&cfg.anonKey&&auth&&auth.access_token){
+  badge.style.background='#dcfce7';badge.style.color='#166534';
+  badge.textContent=`🟢 Cloud Connected · Signed in as ${auth.email||'Owner'}`;
+  if(outBtn)outBtn.style.display='inline-flex';
+  if(msg)msg.textContent='Ready! Every publish saves permanently to Cloud for all visitors.';
+ }else if(cfg.url&&cfg.anonKey){
+  badge.style.background='#e0f2fe';badge.style.color='#075985';
+  badge.textContent='🔵 Cloud Keys Saved · Sign in below to publish live';
+  if(outBtn)outBtn.style.display='none';
+ }else{
+  badge.style.background='#fef3c7';badge.style.color='#92400e';
+  badge.textContent='🟡 Local Mode (Connect Supabase for global live sync)';
+  if(outBtn)outBtn.style.display='none';
+ }
+}
+
+const getPin=()=>localStorage.getItem(PIN_KEY)||'2026';
+function setOwnerMode(on){
+ document.body.classList.toggle('is-owner',!!on);
+ try{if(on)sessionStorage.setItem(SES_KEY,'1');else sessionStorage.removeItem(SES_KEY)}catch(e){}
+}
+
+// IndexedDB helper (handles unlimited thumbnails & videos without localStorage 5MB lag)
+function openDB(){
+ return new Promise((res,rej)=>{
+  const req=indexedDB.open(DB_NAME,1);
+  req.onupgradeneeded=()=>req.result.createObjectStore(STORE);
+  req.onsuccess=()=>res(req.result);
+  req.onerror=()=>rej(req.error);
+ });
+}
+async function dbGet(k){
+ try{const db=await openDB();return await new Promise((res,rej)=>{const r=db.transaction(STORE,'readonly').objectStore(STORE).get(k);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}catch(e){return null}
+}
+async function dbSet(k,v){
+ try{const db=await openDB();return await new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(v,k);tx.oncomplete=()=>res(true);tx.onerror=()=>rej(tx.error)})}catch(e){return false}
+}
+
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+// Apply self-edited texts, pricing, contact, and built-in card overrides
+function applySiteTexts(){
+ const s=state.site||{};
+ const first=(s.firstName||'AYUSH').trim(),last=(s.lastName||'MISHRA').trim();
+ if($('#nbFirst'))$('#nbFirst').textContent=first.toUpperCase();
+ if($('#nbLast'))$('#nbLast').textContent=last.toUpperCase();
+ OWNER_NAME=first;
+ if(first.toUpperCase()!==heroFirst||last.toUpperCase()!==heroLast)rebuildHeroName(first,last);
+ if($('#badgeTxt')&&s.badge)$('#badgeTxt').textContent=s.badge;
+ if($('#irole')&&(s.role1||s.role2))$('#irole').innerHTML=`${esc(s.role1||'Video Editor')} × <span class="tx-gold">${esc(s.role2||'Visual Designer')}</span>`;
+ const yr=s.years||'5';
+ if($('#chipYrs'))$('#chipYrs').textContent=yr+'+';
+ if($('#aboutYrs')){$('#aboutYrs').dataset.n=String(yr);$('#aboutYrs').textContent=yr+'+'}
+ if($('#designSub')&&s.designSub)$('#designSub').textContent=s.designSub;
+ if($('#videoSub')&&s.videoSub)$('#videoSub').textContent=s.videoSub;
+ if(s.bio)setScrubText(s.bio);
+ if($('#skillsList')&&s.skills){
+  $('#skillsList').innerHTML=s.skills.split(',').map(x=>x.trim()).filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('');
+ }
+ if(s.pDesign){if($('#pDesignH'))$('#pDesignH').textContent=s.pDesign;if($('#pDesignC'))$('#pDesignC').textContent=s.pDesign+'+'}
+ if(s.pEdit){if($('#pEditH'))$('#pEditH').textContent=s.pEdit;if($('#pEditC'))$('#pEditC').textContent=s.pEdit+'+'}
+ if(s.pFeat){if($('#pFeatH'))$('#pFeatH').textContent=s.pFeat;if($('#pFeatC'))$('#pFeatC').textContent=s.pFeat}
+ if(s.phone){
+  const digits=s.phone.replace(/\D/g,'');
+  if(digits)PH=digits;
+  if($('#ctPhone')){$('#ctPhone').textContent=s.phone;$('#ctPhone').href='tel:+'+digits}
+  if($('#ctCallBtn'))$('#ctCallBtn').href='tel:+'+digits;
+ }
+ if(s.email&&$('#ctEmail')){$('#ctEmail').textContent=s.email;$('#ctEmail').href='mailto:'+s.email}
+ const fullName=first.charAt(0).toUpperCase()+first.slice(1).toLowerCase()+' '+last.charAt(0).toUpperCase()+last.slice(1).toLowerCase();
+ if($('#ctName'))$('#ctName').textContent=fullName;
+ document.title=`${fullName} | ${s.role1||'Video Editor'} × ${s.role2||'Visual Designer'}`;
+ if($('#footerTxt')&&s.footer)$('#footerTxt').textContent=s.footer;
+ bindOrders();
+}
+
+function populateTextForm(){
+ const s=state.site||{};
+ $('#eFirst').value=s.firstName||'AYUSH';
+ $('#eLast').value=s.lastName||'MISHRA';
+ $('#eRole1').value=s.role1||'Video Editor';
+ $('#eRole2').value=s.role2||'Visual Designer';
+ $('#eBadge').value=s.badge||'Available for projects · 2026';
+ $('#eYears').value=s.years||'5';
+ $('#eDesignSub').value=s.designSub||$('#designSub').textContent;
+ $('#eVideoSub').value=s.videoSub||$('#videoSub').textContent;
+ $('#eBio').value=s.bio||sc.textContent;
+ $('#eSkills').value=s.skills||$$('#skillsList span').map(x=>x.textContent).join(', ');
+ $('#ePDesign').value=s.pDesign||'₹500';
+ $('#ePEdit').value=s.pEdit||'₹1,000';
+ $('#ePFeat').value=s.pFeat||'₹5,000';
+ $('#ePhone').value=s.phone||'+91 9301446471';
+ $('#eEmail').value=s.email||'ayush.shiva.mishra123@gmail.com';
+ $('#eFooter').value=s.footer||$('#footerTxt').textContent;
+}
+
+function applyBuiltinOverrides(){
+ const ov=state.overrides||{};
+ Object.keys(ov).forEach(bid=>{
+  const card=$(`[data-builtin="${bid}"]`),o=ov[bid];
+  if(!card||!o)return;
+  if(o.color)card.style.setProperty('--glow',o.color);
+  const kEl=$('.split-kicker',card);
+  if(kEl&&o.kicker){const num=$('.num',kEl)?.textContent||'01';kEl.innerHTML=`<span class="num">${esc(num)}</span> ${esc(o.kicker)}`}
+  const h3=$('h3',card);if(h3&&o.title)h3.innerHTML=`<span class="tx-3d">${esc(o.title)}</span>`;
+  const p=$('.split-info p',card);if(p&&o.desc!==undefined)p.textContent=o.desc;
+  const meta=$('.split-meta',card);
+  if(meta){
+   const tagsHtml=(o.tags||[]).map(t=>`<span class="tag-pill">${esc(t)}</span>`).join('');
+   meta.innerHTML=`<span class="pr">${esc(o.price||'')}</span>${tagsHtml}`;
+  }
+  const ord=$('.ord',card);if(ord&&o.title)ord.dataset.o=`${o.title} (${o.price||''})`;
+  if(o.imgSrc){const im=$('.media-frame img',card);if(im)im.src=o.imgSrc}
+  if(o.videoUrl){
+   const vd=$('.media-frame video',card);
+   if(vd){delete vd.dataset.src;vd.src=o.videoUrl;if(o.posterUrl)vd.poster=o.posterUrl}
+  }
+ });
+}
+
+async function persistSiteSettings(){
+ await dbSet('portfolio_state',state);
+ if(isCloudReady()&&getCloudAuth()){
+  await cloudUpsertItem({
+   id:'__site_settings__',kind:'settings',kicker:'settings',title:'Site Settings',
+   description:JSON.stringify({site:state.site||{},overrides:state.overrides||{}}),
+   price:'',tags:[],color:'#ff3b9a',media_url:'settings',poster_url:''
+  });
+ }
+}
+
+// Render custom & baked items cleanly
+function renderPortfolioExtras(){
+ // Handle hidden built-ins
+ $$('[data-builtin]').forEach(el=>{
+  el.style.display=state.hiddenBuiltins.includes(el.dataset.builtin)?'none':'';
+ });
+ // Remove previously rendered custom nodes
+ $$('.custom-item').forEach(el=>el.remove());
+
+ const stack=$('#stack');
+ const baseCount=$$('[data-builtin]',stack).filter(e=>e.style.display!=='none').length;
+ state.designs.forEach((d,idx)=>{
+  const num=String(baseCount+idx+1).padStart(2,'0');
+  const art=document.createElement('article');
+  art.className='split-card rv in custom-item';
+  art.style.setProperty('--glow',d.color||'#ff3b9a');
+  const tagsHtml=(d.tags||[]).map(t=>`<span class="tag-pill">${esc(t)}</span>`).join('');
+  art.innerHTML=`
+   <div class="split-info">
+    <div class="split-kicker"><span class="num">${num}</span> ${esc(d.kicker||'Design')}</div>
+    <h3 class="kin in"><span class="tx-3d">${esc(d.title)}</span></h3>
+    <p>${esc(d.desc)}</p>
+    <div class="split-meta"><span class="pr">${esc(d.price||'₹1,000')}</span>${tagsHtml}</div>
+    <div class="split-actions"><a class="btn p ord" data-o="${esc(d.title)} (${esc(d.price||'')})" target="_blank" rel="noopener">Order this →</a></div>
+    <div class="card-owner-bar">
+     <button class="btn s mini" data-edit-d="${d.id}" type="button">✎ Edit</button>
+     <button class="btn s mini" data-del-d="${d.id}" type="button">🗑 Delete</button>
+    </div>
+   </div>
+   <div class="split-media"><figure class="media-frame" data-lb><img loading="lazy" src="${esc(d.imgSrc)}" alt="${esc(d.title)}"></figure></div>`;
+  stack.appendChild(art);
+  bindOrders(art);
+  bindLightbox(art);
+ });
+
+ // Custom videos (split or reel)
+ const vSplits=$('#videoSplits'),reelList=$('#reelList');
+ state.videos.forEach(v=>{
+  const srcUrl=v.blob instanceof Blob?URL.createObjectURL(v.blob):v.videoUrl;
+  const posterUrl=v.posterUrl||'';
+  if(v.kind==='reel'){
+   const ph=document.createElement('div');
+   ph.className='ph custom-item';
+   ph.innerHTML=`<video muted loop playsinline preload="metadata" src="${esc(srcUrl)}" ${posterUrl?`poster="${esc(posterUrl)}"`:''}></video><div class="pt"><b>${esc(v.title)}</b>${esc(v.price)}</div><button class="reel-del" data-del-v="${v.id}" type="button">✕</button>`;
+   reelList.appendChild(ph);
+   attachVideo(ph);
+  }else{
+   const art=document.createElement('article');
+   art.className='split-card rv in custom-item';
+   art.setAttribute('data-vcard','');
+   art.style.setProperty('--glow',v.color||'#ff3b9a');
+   const tagsHtml=(v.tags||[]).map(t=>`<span class="tag-pill">${esc(t)}</span>`).join('');
+   art.innerHTML=`
+    <div class="split-info">
+     <div class="split-kicker"><span class="num">★</span> ${esc(v.kicker||'Video Edit')}</div>
+     <h3 class="kin in"><span class="tx-3d">${esc(v.title)}</span></h3>
+     <p>${esc(v.desc)}</p>
+     <div class="split-meta"><span class="pr">${esc(v.price||'Quote on request')}</span>${tagsHtml}</div>
+     <div class="split-actions">
+      <a class="btn p ord" data-o="${esc(v.title)} (${esc(v.price||'')})" target="_blank" rel="noopener">Order this style →</a>
+      <button class="btn s" data-mute type="button">🔊 Unmute</button>
+      <button class="btn s" data-fs type="button">⛶ Fullscreen</button>
+     </div>
+     <div class="card-owner-bar"><button class="btn s mini" data-del-v="${v.id}" type="button">🗑 Delete Video</button></div>
+    </div>
+    <div class="split-media"><div class="media-frame"><video muted loop playsinline preload="metadata" src="${esc(srcUrl)}" ${posterUrl?`poster="${esc(posterUrl)}"`:''}></video></div></div>`;
+   vSplits.appendChild(art);
+   bindOrders(art);
+   attachVideo(art);
+  }
+ });
+
+ // Update piece counter in About
+ const totalPieces=$$('#designs .split-card').filter(e=>e.style.display!=='none').length
+  +$$('#videos .split-card').filter(e=>e.style.display!=='none').length
+  +$$('#reelList .ph').length;
+ const pc=$('#pieceCount');
+ if(pc){pc.dataset.n=String(totalPieces);pc.textContent=String(totalPieces)}
+ const ss=$('#studioStats');
+ if(ss)ss.textContent=`Custom thumbnails added: ${state.designs.length} · Custom videos/reels added: ${state.videos.length} · Total live portfolio pieces: ${totalPieces}`;
+
+ applyBuiltinOverrides();
+ applySiteTexts();
+
+ // Bind owner edit/delete handlers
+ $$('[data-del-d]').forEach(b=>b.onclick=async()=>{
+  const id=b.dataset.delD;
+  if(isCloudReady()&&getCloudAuth())await cloudDeleteItem(id);
+  state.designs=state.designs.filter(x=>x.id!==id);
+  await dbSet('portfolio_state',state);renderPortfolioExtras();
+ });
+ $$('[data-del-v]').forEach(b=>b.onclick=async()=>{
+  const id=b.dataset.delV;
+  if(isCloudReady()&&getCloudAuth())await cloudDeleteItem(id);
+  state.videos=state.videos.filter(x=>x.id!==id);
+  await dbSet('portfolio_state',state);renderPortfolioExtras();
+ });
+ $$('[data-edit-d]').forEach(b=>b.onclick=()=>{
+  const item=state.designs.find(x=>x.id===b.dataset.editD);
+  if(!item)return;
+  editingId=item.id;editingBuiltinId=null;
+  $('#thumbFormTitle').textContent='Edit Existing Thumbnail';
+  $('#tKicker').value=item.kicker||'';
+  $('#tPrice').value=item.price||'';
+  $('#tTitle').value=item.title||'';
+  $('#tDesc').value=item.desc||'';
+  $('#tTags').value=(item.tags||[]).join(', ');
+  $('#tUrl').value=item.imgSrc||'';
+  uploadedImgData=item.imgSrc||'';uploadedImgBlob=null;
+  $('#tUseFrame').checked=false;
+  openStudio('thumb');
+  loadImgForCanvas(uploadedImgData);
+ });
+ $$('[data-edit-builtin]').forEach(b=>b.onclick=()=>{
+  const bid=b.dataset.editBuiltin,card=$(`[data-builtin="${bid}"]`);
+  if(!card)return;
+  editingId=null;editingBuiltinId=bid;
+  const kRaw=$('.split-kicker',card)?.textContent||'';
+  const kClean=kRaw.replace(/^\s*\S+\s*/,'').trim();
+  $('#thumbFormTitle').textContent=`Edit Card (${bid.toUpperCase()})`;
+  $('#tKicker').value=kClean;
+  $('#tPrice').value=$('.pr',card)?.textContent||'';
+  $('#tTitle').value=$('h3',card)?.textContent||'';
+  $('#tDesc').value=$('.split-info p',card)?.textContent||'';
+  $('#tTags').value=$$('.tag-pill',card).map(x=>x.textContent).join(', ');
+  const imSrc=$('.media-frame img',card)?.getAttribute('src')||'';
+  $('#tUrl').value=imSrc;
+  uploadedImgData=imSrc;uploadedImgBlob=null;
+  $('#tUseFrame').checked=false;
+  openStudio('thumb');
+  loadImgForCanvas(uploadedImgData);
+ });
+ $$('[data-edit-vbuiltin]').forEach(b=>b.onclick=()=>{
+  const bid=b.dataset.editVbuiltin,card=$(`[data-builtin="${bid}"]`);
+  if(!card)return;
+  editingVideoBuiltinId=bid;
+  const kRaw=$('.split-kicker',card)?.textContent||'';
+  $('#vKind').value='split';
+  $('#vKicker').value=kRaw.replace(/^\s*\S+\s*/,'').trim();
+  $('#vPrice').value=$('.pr',card)?.textContent||'';
+  $('#vTitle').value=$('h3',card)?.textContent||'';
+  $('#vDesc').value=$('.split-info p',card)?.textContent||'';
+  $('#vTags').value=$$('.tag-pill',card).map(x=>x.textContent).join(', ');
+  const vd=$('.media-frame video',card);
+  const vSrc=vd?(vd.getAttribute('src')||vd.dataset.src||''):'';
+  $('#vUrl').value=vSrc;
+  uploadedVideoBlob=null;uploadedPosterBlob=null;uploadedPosterUrl=vd?.getAttribute('poster')||'';
+  if(vSrc)$('#vPreview').src=vSrc;
+  openStudio('video');
+ });
+ frame();
+}
+
+$$('[data-hide-builtin]').forEach(b=>b.onclick=async()=>{
+ const id=b.dataset.hideBuiltin;
+ if(isCloudReady()&&getCloudAuth())await cloudHideBuiltin(id);
+ if(!state.hiddenBuiltins.includes(id))state.hiddenBuiltins.push(id);
+ await dbSet('portfolio_state',state);renderPortfolioExtras();
+});
+
+// Load baked data + IndexedDB + live Supabase Cloud (if configured)
+(async function initState(){
+ try{
+  const baked=JSON.parse($('#baked-data').textContent||'{}');
+  if(Array.isArray(baked.designs))state.designs=baked.designs;
+  if(Array.isArray(baked.videos))state.videos=baked.videos;
+  if(Array.isArray(baked.hiddenBuiltins))state.hiddenBuiltins=baked.hiddenBuiltins;
+  if(baked.site&&typeof baked.site==='object')state.site=baked.site;
+  if(baked.overrides&&typeof baked.overrides==='object')state.overrides=baked.overrides;
+ }catch(e){}
+ const saved=await dbGet('portfolio_state');
+ if(saved&&typeof saved==='object'){
+  if(Array.isArray(saved.designs))state.designs=saved.designs;
+  if(Array.isArray(saved.videos))state.videos=saved.videos;
+  if(Array.isArray(saved.hiddenBuiltins))state.hiddenBuiltins=saved.hiddenBuiltins;
+  if(saved.site&&typeof saved.site==='object')state.site=saved.site;
+  if(saved.overrides&&typeof saved.overrides==='object')state.overrides=saved.overrides;
+ }
+ renderPortfolioExtras();
+ if(isCloudReady()){
+  const ok=await cloudFetchItems();
+  if(ok)renderPortfolioExtras();
+ }
+ updateCloudUI();
+})();
+
+/* ═════════ OWNER UNLOCK TRIGGERS (Invisible to regular visitors) ═════════ */
+const pinModal=$('#pinModal'),pinInput=$('#pinInput'),pinErr=$('#pinErr');
+function promptPin(){
+ if(document.body.classList.contains('is-owner')){openStudio('thumb');return}
+ pinErr.textContent='';pinInput.value='';pinModal.classList.add('on');
+ setTimeout(()=>pinInput.focus(),60);
+}
+$('#pinCancel').onclick=()=>pinModal.classList.remove('on');
+function tryUnlock(){
+ if(pinInput.value.trim()===getPin()){
+  pinModal.classList.remove('on');
+  setOwnerMode(true);
+  openStudio('thumb');
+ }else{
+  pinErr.textContent='Incorrect PIN. Please try again.';
+ }
+}
+$('#pinSubmit').onclick=tryUnlock;
+pinInput.onkeydown=e=>{if(e.key==='Enter')tryUnlock()};
+
+// 1) Secret keyboard shortcut: Alt + O (or Ctrl + Shift + A)
+addEventListener('keydown',e=>{
+ if((e.altKey&&(e.key==='o'||e.key==='O'))||(e.ctrlKey&&e.shiftKey&&(e.key==='A'||e.key==='a'))){e.preventDefault();promptPin()}
+});
+// 2) Secret double-click anywhere on AYUSH.MISHRA logo in navbar
+$('#navBrand').ondblclick=()=>promptPin();
+// 3) URL trigger: ?owner=1 or #owner
+if(new URLSearchParams(location.search).get('owner')==='1'||location.hash==='#owner'){
+ setTimeout(promptPin,300);
+}
+if(sessionStorage.getItem(SES_KEY)==='1')setOwnerMode(true);
+
+/* ═════════ CREATOR STUDIO PAGE LOGIC ═════════ */
+const studioPage=$('#studioPage');
+function openStudio(tab='thumb'){
+ studioPage.classList.add('on');
+ document.body.style.overflow='hidden';
+ switchTab(tab);
+ drawFrameCanvas();
+}
+function closeStudio(){
+ studioPage.classList.remove('on');
+ document.body.style.overflow='';
+ editingId=null;editingBuiltinId=null;editingVideoBuiltinId=null;
+ $('#thumbFormTitle').textContent='Design or Upload a New Thumbnail';
+}
+function switchTab(mode){
+ $$('.st-tab').forEach(b=>b.classList.toggle('on',b.dataset.mode===mode));
+ $('#tabThumb').style.display=mode==='thumb'?'grid':'none';
+ $('#tabVideo').style.display=mode==='video'?'grid':'none';
+ $('#tabTexts').style.display=mode==='texts'?'grid':'none';
+ $('#tabSettings').style.display=mode==='settings'?'grid':'none';
+ if(mode==='texts')populateTextForm();
+}
+$$('.st-tab').forEach(b=>b.onclick=()=>switchTab(b.dataset.mode));
+$('#ownerBarBtn').onclick=()=>openStudio('thumb');
+$('#openThumbStudio').onclick=()=>{editingId=null;editingBuiltinId=null;uploadedImgData='';$('#tFile').value='';$('#tUrl').value='';$('#tUseFrame').checked=true;openStudio('thumb')};
+$('#openTextStudio1').onclick=()=>openStudio('texts');
+$('#openVideoStudio').onclick=()=>{editingVideoBuiltinId=null;openStudio('video')};
+$('#stBack').onclick=closeStudio;
+$('#lockOwnerBtn').onclick=()=>{closeStudio();setOwnerMode(false)};
+
+// Swatches
+let selectedThumbColor='#ff3b9a',selectedVideoColor='#ff3b9a';
+$$('#tSwatches .sw').forEach(s=>s.onclick=()=>{$$('#tSwatches .sw').forEach(x=>x.classList.remove('on'));s.classList.add('on');selectedThumbColor=s.dataset.col});
+$$('#vSwatches .sw').forEach(s=>s.onclick=()=>{$$('#vSwatches .sw').forEach(x=>x.classList.remove('on'));s.classList.add('on');selectedVideoColor=s.dataset.col});
+
+// Live 1280x720 Editable Thumbnail Frame Canvas
+const canvas=$('#thumbCanvas'),ctx=canvas.getContext('2d');
+let loadedPreviewImg=null;
+function loadImgForCanvas(src){
+ if(!src){loadedPreviewImg=null;drawFrameCanvas();return}
+ const im=new Image();
+ im.crossOrigin='anonymous';
+ im.onload=()=>{loadedPreviewImg=im;drawFrameCanvas()};
+ im.onerror=()=>{loadedPreviewImg=null;drawFrameCanvas()};
+ im.src=src;
+}
+function drawFrameCanvas(){
+ const W=1280,H=720;
+ ctx.clearRect(0,0,W,H);
+ const bgMode=$('#fBgStyle').value;
+ const g=ctx.createLinearGradient(0,0,W,H);
+ if(bgMode==='pink-red'){g.addColorStop(0,'#ff2e7a');g.addColorStop(.5,'#ff6b9d');g.addColorStop(1,'#8b5cf6')}
+ else if(bgMode==='rainbow'){g.addColorStop(0,'#ff3b9a');g.addColorStop(.35,'#a855f7');g.addColorStop(.7,'#38bdf8');g.addColorStop(1,'#fbbf24')}
+ else if(bgMode==='sunset'){g.addColorStop(0,'#f59e0b');g.addColorStop(.5,'#ff2e55');g.addColorStop(1,'#ec4899')}
+ else{g.addColorStop(0,'#7c3aed');g.addColorStop(.5,'#2563eb');g.addColorStop(1,'#ec4899')}
+ ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+
+ if(loadedPreviewImg){
+  const iw=loadedPreviewImg.naturalWidth,ih=loadedPreviewImg.naturalHeight;
+  const sc=Math.max(W/iw,H/ih),dw=iw*sc,dh=ih*sc;
+  ctx.drawImage(loadedPreviewImg,(W-dw)/2,(H-dh)/2,dw,dh);
+ }else{
+  // luminous decorative rings
+  const rg=ctx.createRadialGradient(W*.78,H*.32,20,W*.78,H*.32,420);
+  rg.addColorStop(0,'rgba(255,255,255,.55)');rg.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=rg;ctx.fillRect(0,0,W,H);
+ }
+
+ if($('#tUseFrame').checked){
+  // Subtle frame border
+  ctx.strokeStyle='rgba(255,255,255,.85)';ctx.lineWidth=14;ctx.strokeRect(20,20,W-40,H-40);
+
+  // Corner badge
+  const badge=$('#fBadge').value.trim();
+  if(badge){
+   ctx.font='800 32px "Plus Jakarta Sans",sans-serif';
+   const bw=ctx.measureText(badge).width+48;
+   ctx.fillStyle='rgba(255,255,255,.92)';
+   ctx.beginPath();ctx.roundRect(56,52,bw,58,29);ctx.fill();
+   ctx.fillStyle='#db2777';ctx.textBaseline='middle';ctx.fillText(badge,80,82);
+  }
+
+  // Headline clean gradient text
+  const title=$('#fTitle').value.trim();
+  if(title){
+   const st=$('#fTextStyle').value;
+   ctx.font='800 108px "Bricolage Grotesque",sans-serif';
+   ctx.textAlign='center';ctx.textBaseline='middle';
+   ctx.save();
+   ctx.shadowColor='rgba(50,11,40,.35)';ctx.shadowBlur=24;ctx.shadowOffsetY=8;
+   const tg=ctx.createLinearGradient(0,H*.45,0,H*.68);
+   if(st==='gold'){tg.addColorStop(0,'#fffbeb');tg.addColorStop(.45,'#fde047');tg.addColorStop(1,'#f59e0b')}
+   else if(st==='silver'){tg.addColorStop(0,'#ffffff');tg.addColorStop(.5,'#e2e8f0');tg.addColorStop(1,'#94a3b8')}
+   else if(st==='rainbow'){tg.addColorStop(0,'#ff85c0');tg.addColorStop(.5,'#fde047');tg.addColorStop(1,'#38bdf8')}
+   else{tg.addColorStop(0,'#ffffff');tg.addColorStop(1,'#ffe4f2')}
+   ctx.fillStyle=tg;ctx.fillText(title,W/2,H*.56,W-140);
+   ctx.restore();
+   ctx.textAlign='left';
+  }
+
+  // Sub-caption
+  const sub=$('#fSub').value.trim();
+  if(sub){
+   ctx.font='800 30px "Plus Jakarta Sans",sans-serif';
+   ctx.textAlign='center';ctx.fillStyle='rgba(255,255,255,.94)';
+   ctx.fillText(sub,W/2,H*.72,W-180);
+   ctx.textAlign='left';
+  }
+ }
+}
+['#tUseFrame','#fTitle','#fBadge','#fSub','#fTextStyle','#fBgStyle'].forEach(id=>{
+ $(id).addEventListener('input',drawFrameCanvas);
+ $(id).addEventListener('change',drawFrameCanvas);
+});
+$('#tFile').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;
+ uploadedImgBlob=f;
+ const r=new FileReader();
+ r.onload=()=>{uploadedImgData=r.result;loadImgForCanvas(uploadedImgData)};
+ r.readAsDataURL(f);
+};
+$('#tUrl').oninput=e=>{
+ const v=e.target.value.trim();
+ if(v){uploadedImgData=v;uploadedImgBlob=null;loadImgForCanvas(v)}
+};
+
+$('#saveThumbBtn').onclick=async()=>{
+ const btn=$('#saveThumbBtn'),oldTxt=btn.textContent;
+ btn.disabled=true;btn.textContent='Saving...';
+ try{
+  const useFrame=$('#tUseFrame').checked||!uploadedImgData;
+  let finalImg='';
+  if(isCloudReady()&&getCloudAuth()){
+   btn.textContent='☁️ Uploading to Cloud...';
+   if(useFrame){
+    const blob=await new Promise(res=>canvas.toBlob(res,'image/jpeg',0.9));
+    finalImg=await cloudUploadFile(blob,'jpg');
+   }else if(uploadedImgBlob){
+    const ext=(uploadedImgBlob.name.split('.').pop()||'jpg').toLowerCase();
+    finalImg=await cloudUploadFile(uploadedImgBlob,ext);
+   }else{
+    finalImg=uploadedImgData;
+   }
+  }else{
+   finalImg=useFrame?canvas.toDataURL('image/jpeg',0.9):uploadedImgData;
+  }
+
+  const item={
+   id:editingBuiltinId||editingId||('d_'+Date.now()),
+   kicker:$('#tKicker').value.trim()||'Design',
+   title:$('#tTitle').value.trim()||'Untitled Design',
+   desc:$('#tDesc').value.trim()||'',
+   price:$('#tPrice').value.trim()||'₹1,000',
+   tags:$('#tTags').value.split(',').map(x=>x.trim()).filter(Boolean),
+   color:selectedThumbColor,
+   imgSrc:finalImg
+  };
+  if(editingBuiltinId){
+   state.overrides=state.overrides||{};
+   state.overrides[editingBuiltinId]=item;
+   await persistSiteSettings();
+  }else{
+   if(isCloudReady()&&getCloudAuth()){
+    await cloudUpsertItem({
+     id:item.id,kind:'design',kicker:item.kicker,title:item.title,description:item.desc,
+     price:item.price,tags:item.tags,color:item.color,media_url:item.imgSrc,poster_url:''
+    });
+   }
+   if(editingId){
+    const i=state.designs.findIndex(x=>x.id===editingId);
+    if(i>=0)state.designs[i]=item;else state.designs.push(item);
+   }else{
+    state.designs.push(item);
+   }
+   await dbSet('portfolio_state',state);
+  }
+  renderPortfolioExtras();
+  closeStudio();
+  $('#designs').scrollIntoView({behavior:'smooth'});
+ }catch(err){
+  alert(err.message||'Could not save thumbnail.');
+ }finally{
+  btn.disabled=false;btn.textContent=oldTxt;
+ }
+};
+
+// Video studio handlers
+$('#vFile').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;
+ uploadedVideoBlob=f;
+ $('#vPreview').src=URL.createObjectURL(f);
+};
+$('#vUrl').oninput=e=>{
+ const v=e.target.value.trim();
+ if(v){uploadedVideoUrl=v;uploadedVideoBlob=null;$('#vPreview').src=v}
+};
+$('#vPosterFile').onchange=e=>{
+ const f=e.target.files[0];if(!f)return;
+ uploadedPosterBlob=f;
+ const r=new FileReader();r.onload=()=>{uploadedPosterUrl=r.result;$('#vPreview').poster=r.result};r.readAsDataURL(f);
+};
+$('#saveVideoBtn').onclick=async()=>{
+ if(!uploadedVideoBlob&&!$('#vUrl').value.trim()){
+  alert('Please upload a video file or enter a video path/URL.');return;
+ }
+ const btn=$('#saveVideoBtn'),oldTxt=btn.textContent;
+ btn.disabled=true;btn.textContent='Saving...';
+ try{
+  let finalVideoUrl=$('#vUrl').value.trim(),finalPosterUrl=uploadedPosterUrl;
+  let storeBlob=uploadedVideoBlob||null;
+  if(isCloudReady()&&getCloudAuth()){
+   btn.textContent='☁️ Uploading Video to Cloud...';
+   if(uploadedVideoBlob){
+    const ext=(uploadedVideoBlob.name.split('.').pop()||'mp4').toLowerCase();
+    finalVideoUrl=await cloudUploadFile(uploadedVideoBlob,ext);
+    storeBlob=null;
+   }
+   if(uploadedPosterBlob){
+    const pext=(uploadedPosterBlob.name.split('.').pop()||'jpg').toLowerCase();
+    finalPosterUrl=await cloudUploadFile(uploadedPosterBlob,pext);
+   }
+  }
+  const item={
+   id:editingVideoBuiltinId||('v_'+Date.now()),
+   kind:$('#vKind').value,
+   kicker:$('#vKicker').value.trim()||'Video Edit',
+   title:$('#vTitle').value.trim()||'New Video Showcase',
+   desc:$('#vDesc').value.trim()||'',
+   price:$('#vPrice').value.trim()||'₹2,500',
+   tags:$('#vTags').value.split(',').map(x=>x.trim()).filter(Boolean),
+   color:selectedVideoColor,
+   blob:storeBlob,
+   videoUrl:finalVideoUrl,
+   posterUrl:finalPosterUrl
+  };
+  if(editingVideoBuiltinId){
+   state.overrides=state.overrides||{};
+   state.overrides[editingVideoBuiltinId]=item;
+   await persistSiteSettings();
+  }else{
+   if(isCloudReady()&&getCloudAuth()){
+    await cloudUpsertItem({
+     id:item.id,kind:item.kind,kicker:item.kicker,title:item.title,description:item.desc,
+     price:item.price,tags:item.tags,color:item.color,media_url:item.videoUrl,poster_url:item.posterUrl
+    });
+   }
+   state.videos.push(item);
+   await dbSet('portfolio_state',state);
+  }
+  uploadedVideoBlob=null;uploadedPosterBlob=null;uploadedPosterUrl='';$('#vFile').value='';$('#vUrl').value='';$('#vPosterFile').value='';
+  renderPortfolioExtras();
+  closeStudio();
+  $('#videos').scrollIntoView({behavior:'smooth'});
+ }catch(err){
+  alert(err.message||'Could not publish video.');
+ }finally{
+  btn.disabled=false;btn.textContent=oldTxt;
+ }
+};
+
+// Save & Reset Site Texts
+$('#saveSiteTextsBtn').onclick=async()=>{
+ const btn=$('#saveSiteTextsBtn'),oldTxt=btn.textContent;
+ btn.disabled=true;btn.textContent='Saving...';
+ try{
+  state.site={
+   firstName:$('#eFirst').value.trim()||'AYUSH',
+   lastName:$('#eLast').value.trim()||'MISHRA',
+   role1:$('#eRole1').value.trim()||'Video Editor',
+   role2:$('#eRole2').value.trim()||'Visual Designer',
+   badge:$('#eBadge').value.trim()||'Available for projects · 2026',
+   years:$('#eYears').value.trim()||'5',
+   designSub:$('#eDesignSub').value.trim(),
+   videoSub:$('#eVideoSub').value.trim(),
+   bio:$('#eBio').value.trim(),
+   skills:$('#eSkills').value.trim(),
+   pDesign:$('#ePDesign').value.trim()||'₹500',
+   pEdit:$('#ePEdit').value.trim()||'₹1,000',
+   pFeat:$('#ePFeat').value.trim()||'₹5,000',
+   phone:$('#ePhone').value.trim()||'+91 9301446471',
+   email:$('#eEmail').value.trim()||'ayush.shiva.mishra123@gmail.com',
+   footer:$('#eFooter').value.trim()||'AYUSH MISHRA · CREATIVE PORTFOLIO · 2026'
+  };
+  await persistSiteSettings();
+  renderPortfolioExtras();
+  closeStudio();
+  window.scrollTo({top:0,behavior:'smooth'});
+ }catch(err){
+  alert(err.message||'Could not save site texts.');
+ }finally{
+  btn.disabled=false;btn.textContent=oldTxt;
+ }
+};
+$('#resetSiteTextsBtn').onclick=async()=>{
+ if(!confirm('Reset hero, bio, contact & built-in card texts back to original defaults?'))return;
+ state.site={};state.overrides={};
+ await persistSiteSettings();
+ location.reload();
+};
+
+// Cloud Config, Sign-In, Settings & Export HTML
+$('#copySqlBtn').onclick=async()=>{
+ try{await navigator.clipboard.writeText(SETUP_SQL);alert('Setup SQL copied! Paste it into Supabase -> SQL Editor and click Run.')}
+ catch(e){prompt('Copy this SQL into Supabase SQL Editor:',SETUP_SQL)}
+};
+$('#saveCloudCfgBtn').onclick=()=>{
+ const url=$('#sbUrl').value.trim().replace(/\/+$/,''),anonKey=$('#sbKey').value.trim();
+ localStorage.setItem(CLOUD_CFG_KEY,JSON.stringify({url,anonKey}));
+ updateCloudUI();
+ alert('Cloud keys saved! Now sign in with your Supabase user email & password below.');
+};
+$('#sbLoginBtn').onclick=async()=>{
+ const c=getCloudCfg(),email=$('#sbEmail').value.trim(),password=$('#sbPass').value,msg=$('#sbAuthMsg');
+ if(!c.url||!c.anonKey){msg.textContent='Save Supabase URL and Anon Key first.';return}
+ if(!email||!password){msg.textContent='Enter your Supabase user email and password.';return}
+ msg.textContent='Signing in...';
+ try{
+  const r=await fetch(`${c.url}/auth/v1/token?grant_type=password`,{
+   method:'POST',
+   headers:{'apikey':c.anonKey,'Content-Type':'application/json'},
+   body:JSON.stringify({email,password})
+  });
+  const d=await r.json();
+  if(!r.ok)throw new Error(d.error_description||d.msg||'Sign-in failed');
+  setCloudAuth({access_token:d.access_token,refresh_token:d.refresh_token,email:d.user?.email||email,expires_at:Date.now()+(d.expires_in||3600)*1000});
+  $('#sbPass').value='';
+  const ok=await cloudFetchItems();
+  if(ok)renderPortfolioExtras();
+ }catch(err){msg.textContent=err.message}
+};
+$('#sbLogoutBtn').onclick=()=>{setCloudAuth(null);$('#sbAuthMsg').textContent='Signed out of Cloud.'};
+
+$('#savePinBtn').onclick=()=>{
+ const np=$('#newPinInput').value.trim();
+ if(np.length<3){alert('Enter at least 3 characters for your PIN.');return}
+ localStorage.setItem(PIN_KEY,np);$('#newPinInput').value='';
+ alert('Owner PIN updated!');
+};
+$('#resetCustomBtn').onclick=async()=>{
+ if(!confirm('Clear local browser cache? (Cloud items stay safe in Supabase)'))return;
+ state={designs:[],videos:[],hiddenBuiltins:[]};
+ await dbSet('portfolio_state',state);
+ if(isCloudReady())await cloudFetchItems();
+ renderPortfolioExtras();
+};
+function exportUpdatedHtml(){
+ const clone=document.documentElement.cloneNode(true);
+ clone.querySelector('body').classList.remove('is-owner');
+ clone.querySelector('body').style.overflow='';
+ clone.querySelector('#studioPage').classList.remove('on');
+ clone.querySelector('#pinModal').classList.remove('on');
+ clone.querySelectorAll('.custom-item').forEach(e=>e.remove());
+ const cc=clone.querySelector('#cloud-config');
+ if(cc)cc.textContent=JSON.stringify(getCloudCfg());
+ const exportState={
+  designs:state.designs,
+  videos:state.videos.filter(v=>v.videoUrl).map(({blob,...rest})=>rest),
+  hiddenBuiltins:state.hiddenBuiltins,
+  site:state.site||{},
+  overrides:state.overrides||{}
+ };
+ const bd=clone.querySelector('#baked-data');
+ if(bd)bd.textContent=JSON.stringify(exportState);
+ const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='index.html';a.click();
+}
+$('#exportHtmlBtn1').onclick=exportUpdatedHtml;
+$('#exportHtmlBtn2').onclick=exportUpdatedHtml;
+</script>
+</body></html>
